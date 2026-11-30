@@ -1,6 +1,12 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import Image from "next/image";
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 interface CaseItem {
   id: string;
@@ -78,12 +84,43 @@ const cases: CaseItem[] = [
 ];
 
 export function RealisationsSection() {
+  const containerRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const container = containerRef.current;
+    if (!container) return;
+
+    const cards = gsap.utils.toArray<HTMLElement>(".scard");
+    cards.forEach((card, i) => {
+      const next = cards[i + 1];
+      if (next) {
+        gsap.fromTo(
+          card,
+          { opacity: 1, scale: 1 },
+          {
+            opacity: 0.2,
+            scale: 0.92,
+            ease: "none",
+            immediateRender: false,
+            scrollTrigger: {
+              trigger: next,
+              start: () => `top bottom-=${next.offsetHeight * 0.33}`,
+              end: "top 96px",
+              scrub: true,
+              invalidateOnRefresh: true,
+            },
+          }
+        );
+      }
+    });
+  }, []);
+
   return (
-    <section className="sec on-light bg-[#F1EDE6] text-[#0B0710] py-36 relative z-10" id="realisations">
+    <section ref={containerRef} className="sec on-light bg-[#F1EDE6] text-[#0B0710] py-36 relative z-10" id="realisations" data-bg="#f1ede6">
       <div className="wrap max-w-[1440px] mx-auto px-6 lg:px-12">
         <div className="svc-intro flex flex-col sm:flex-row justify-between sm:items-end gap-6 mb-20">
           <div>
-            <span className="label micro uppercase tracking-wider text-xs font-bold text-[#8d8697] mb-4 block">
+            <span className="label micro rv uppercase tracking-wider text-xs font-bold text-[#8d8697] mb-4 block">
               (Réalisations)
             </span>
             <h2 className="text-4xl sm:text-6xl font-bold tracking-tight">
@@ -105,7 +142,7 @@ export function RealisationsSection() {
           {cases.map((c, i) => (
             <article
               key={c.id}
-              className="scard sticky top-24 rounded-[36px] p-8 sm:p-12 grid lg:grid-cols-[1.1fr_1fr] gap-8 items-center shadow-xl transition-all"
+              className="scard sticky top-24 rounded-[36px] p-8 sm:p-12 grid lg:grid-cols-[1.1fr_1fr] gap-8 items-center shadow-xl transition-all will-change-transform"
               style={{
                 backgroundColor: c.bgColor,
                 color: c.textColor,

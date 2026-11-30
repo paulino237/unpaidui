@@ -1,10 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, Star } from "lucide-react";
-import { CanvasRibbon } from "./canvas-ribbon";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { CanvasRibbon, CanvasRibbonHandle } from "./canvas-ribbon";
+
+gsap.registerPlugin(ScrollTrigger);
 
 interface ProjectItem {
   id: string;
@@ -96,24 +100,84 @@ const logos = [
 ];
 
 export function HeroStage() {
+  const stageRef = useRef<HTMLElement | null>(null);
+  const ribbonRef = useRef<CanvasRibbonHandle | null>(null);
+  const cardRef = useRef<HTMLDivElement | null>(null);
+
   const [activeProject, setActiveProject] = useState<number | null>(null);
-  const [mousePos, setMousePos] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
   const [showCookies, setShowCookies] = useState(true);
 
   const handleHover = (idx: number | null, pos?: { x: number; y: number }) => {
     setActiveProject(idx);
-    if (pos) {
-      setMousePos(pos);
+    if (pos && cardRef.current) {
+      const card = cardRef.current;
+      const x = Math.min(window.innerWidth - 420, Math.max(20, pos.x - 200));
+      const y = Math.min(window.innerHeight - 380, Math.max(80, pos.y - 180));
+      gsap.to(card, { x, y, duration: 0.35, ease: "power3.out" });
     }
   };
+
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage) return;
+
+    gsap.from("#copy h1, #copy .side, #htrust .marquee", {
+      y: 40,
+      opacity: 0,
+      duration: 1.1,
+      ease: "power3.out",
+      stagger: 0.12,
+      delay: 0.2,
+    });
+
+    gsap.set(".head", { y: 24, opacity: 0 });
+    gsap.set(".hint", { opacity: 0 });
+
+    const animObj = { p: 0 };
+
+    const tl = gsap.timeline({
+      defaults: { ease: "none" },
+      scrollTrigger: {
+        trigger: stage,
+        start: "top top",
+        end: "+=180%",
+        pin: true,
+        scrub: 1,
+        onUpdate: () => {
+          if (ribbonRef.current) {
+            ribbonRef.current.setProgress(animObj.p);
+          }
+        },
+      },
+    });
+
+    tl.to("#copy", { y: -70, autoAlpha: 0, duration: 0.3 }, 0)
+      .to("#htrust", { y: 40, autoAlpha: 0, duration: 0.25 }, 0)
+      .to(animObj, { p: 1, duration: 0.8, ease: "power2.inOut" }, 0.05)
+      .to(".head", { opacity: 1, y: 0, duration: 0.2 }, 0.7)
+      .to(".hint", { opacity: 1, duration: 0.15 }, 0.8)
+      .set({}, {}, 1.05);
+
+    return () => {
+      ScrollTrigger.getAll().forEach((t) => t.kill());
+    };
+  }, []);
 
   const currentProj = activeProject !== null ? projects[activeProject] : null;
 
   return (
-    <section className="stage relative min-h-screen flex flex-col justify-between pt-36 pb-8 overflow-hidden" id="top" aria-label="Accueil">
-      <CanvasRibbon onHoverPoint={handleHover} />
+    <section
+      ref={stageRef}
+      className="stage relative min-h-screen flex flex-col justify-between pt-36 pb-8 overflow-hidden"
+      id="top"
+      aria-label="Accueil"
+    >
+      <CanvasRibbon ref={ribbonRef} onHoverPoint={handleHover} />
 
-      <div className="copy wrap relative z-10 mx-auto w-full max-w-[1440px] px-6 lg:px-12 grid lg:grid-cols-[1.1fr_1fr] gap-12 items-start" id="copy">
+      <div
+        className="copy wrap relative z-10 mx-auto w-full max-w-[1440px] px-6 lg:px-12 grid lg:grid-cols-[1.1fr_1fr] gap-12 items-start"
+        id="copy"
+      >
         <div>
           <Link
             href="#realisations"
@@ -137,7 +201,13 @@ export function HeroStage() {
               aria-label="Note de 5 sur 5 sur Sortlist"
               className="inline-flex items-center gap-2.5 text-xs font-bold text-[#0b0710]"
             >
-              <Image src="/img/badges/sortlist.png" alt="Sortlist" width={74} height={19} className="h-4 w-auto object-contain" />
+              <Image
+                src="/img/badges/sortlist.png"
+                alt="Sortlist"
+                width={74}
+                height={19}
+                className="h-4 w-auto object-contain"
+              />
               <span className="opacity-40">|</span>
               <div className="flex items-center gap-1">
                 <Star className="w-3.5 h-3.5 fill-[#fbc22f] text-[#fbc22f]" />
@@ -151,7 +221,13 @@ export function HeroStage() {
               rel="noopener noreferrer"
               className="opacity-90 hover:opacity-100 transition-opacity"
             >
-              <Image src="/img/badges/client-first.svg" alt="Certified Agency Client-First" width={160} height={24} className="h-5 w-auto" />
+              <Image
+                src="/img/badges/client-first.svg"
+                alt="Certified Agency Client-First"
+                width={160}
+                height={24}
+                className="h-5 w-auto"
+              />
             </a>
           </div>
 
@@ -183,11 +259,29 @@ export function HeroStage() {
         </div>
       </div>
 
-      <div className="hero-logos relative z-10 w-full mt-auto pt-16 pb-4" id="htrust">
+      <div
+        className="head absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 text-center w-full max-w-[980px] px-6 pointer-events-none"
+        id="projets"
+      >
+        <span className="micro hk uppercase tracking-wider text-xs font-bold text-[#8d8697] mb-6 block">
+          (Notre mission)
+        </span>
+        <h2 className="text-3xl sm:text-5xl xl:text-6xl font-semibold tracking-tight text-[#0b0710] leading-tight">
+          On fait <span className="bg-gradient-to-r from-[#ff5735] via-[#ff007f] to-[#b61bd1] bg-clip-text text-transparent">resplendir</span> chaque entreprise qu’on accompagne, et chaque projet devient une couleur de notre Rainboow.
+        </h2>
+      </div>
+
+      <div
+        className="hero-logos relative z-10 w-full mt-auto pt-16 pb-4"
+        id="htrust"
+      >
         <div className="marquee logos overflow-hidden">
           <div className="animate-marquee flex items-center gap-16">
             {[...logos, ...logos].map((l, i) => (
-              <div key={i} className="flex-none flex items-center justify-center opacity-40 hover:opacity-80 transition-opacity">
+              <div
+                key={i}
+                className="flex-none flex items-center justify-center opacity-40 hover:opacity-80 transition-opacity"
+              >
                 <Image
                   src={l.src}
                   alt={l.name}
@@ -199,6 +293,16 @@ export function HeroStage() {
             ))}
           </div>
         </div>
+      </div>
+
+      <div className="hint absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3 px-5 py-2.5 rounded-full bg-white/60 backdrop-blur-xl border border-white/80 shadow-xl pointer-events-none">
+        <span className="relative flex h-2.5 w-2.5">
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#ff007f] opacity-75" />
+          <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#ff007f]" />
+        </span>
+        <span className="text-xs font-semibold uppercase tracking-wider text-[#0b0710]" id="how">
+          Passez votre souris sur le Rainboow
+        </span>
       </div>
 
       {showCookies && (
@@ -223,75 +327,69 @@ export function HeroStage() {
         </div>
       )}
 
-      <div className="hint absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3 px-5 py-2.5 rounded-full bg-white/10 backdrop-blur-xl border border-white/20 shadow-xl pointer-events-none">
-        <span className="relative flex h-2.5 w-2.5">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#ff007f] opacity-75" />
-          <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#ff007f]" />
-        </span>
-        <span className="text-xs font-semibold uppercase tracking-wider text-white" id="how">
-          Passez votre souris sur le Rainboow
-        </span>
+      <div
+        ref={cardRef}
+        className="card fixed z-50 pointer-events-none transition-opacity duration-200"
+        style={{
+          backgroundColor: currentProj?.bgColor || "#5452e0",
+          color: currentProj?.textColor || "#f4f0ea",
+          opacity: currentProj ? 1 : 0,
+          visibility: currentProj ? "visible" : "hidden",
+          width: "380px",
+          borderRadius: "30px",
+          padding: "16px",
+          boxShadow: "0 40px 80px -20px rgba(0,0,0,0.8)",
+          top: 0,
+          left: 0,
+        }}
+      >
+        {currentProj && (
+          <>
+            {currentProj.image && (
+              <div className="aspect-[16/10] rounded-2xl overflow-hidden mb-4 bg-black/10">
+                <Image
+                  src={currentProj.image}
+                  alt={currentProj.name}
+                  width={380}
+                  height={240}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            )}
+
+            {currentProj.isCta && (
+              <div className="aspect-[16/10] rounded-2xl mb-4 bg-white/10 flex items-center justify-center">
+                <span className="text-4xl font-extrabold tracking-tight">Et vous ?</span>
+              </div>
+            )}
+
+            <div className="flex justify-between items-center text-xs font-bold uppercase tracking-wider opacity-70 mb-2">
+              <span>({currentProj.id})</span>
+              <span>{currentProj.category}</span>
+            </div>
+
+            <h3 className="text-3xl font-extrabold tracking-tight mb-2 leading-none">
+              {currentProj.name}
+            </h3>
+
+            <p className="text-sm font-medium opacity-85 leading-relaxed mb-4">
+              {currentProj.desc}
+            </p>
+
+            <Link
+              href={currentProj.url}
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold pointer-events-auto shadow-md"
+              style={{
+                backgroundColor: currentProj.textColor,
+                color: currentProj.bgColor,
+              }}
+            >
+              <span>{currentProj.isCta ? "Réserver un appel" : "Voir le projet"}</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </>
+        )}
       </div>
-
-      {currentProj && (
-        <div
-          className="card fixed z-50 pointer-events-none transition-transform duration-150 ease-out"
-          style={{
-            transform: `translate(${Math.min(window.innerWidth - 420, Math.max(20, mousePos.x - 200))}px, ${Math.min(window.innerHeight - 380, Math.max(80, mousePos.y - 180))}px)`,
-            backgroundColor: currentProj.bgColor,
-            color: currentProj.textColor,
-            opacity: 1,
-            visibility: "visible",
-            width: "380px",
-            borderRadius: "30px",
-            padding: "16px",
-            boxShadow: "0 40px 80px -20px rgba(0,0,0,0.8)",
-          }}
-        >
-          {currentProj.image && (
-            <div className="aspect-[16/10] rounded-2xl overflow-hidden mb-4 bg-black/10">
-              <Image
-                src={currentProj.image}
-                alt={currentProj.name}
-                width={380}
-                height={240}
-                className="w-full h-full object-cover"
-              />
-            </div>
-          )}
-
-          {currentProj.isCta && (
-            <div className="aspect-[16/10] rounded-2xl mb-4 bg-white/10 flex items-center justify-center">
-              <span className="text-4xl font-extrabold tracking-tight">Et vous ?</span>
-            </div>
-          )}
-
-          <div className="flex justify-between items-center text-xs font-bold uppercase tracking-wider opacity-70 mb-2">
-            <span>({currentProj.id})</span>
-            <span>{currentProj.category}</span>
-          </div>
-
-          <h3 className="text-3xl font-extrabold tracking-tight mb-2 leading-none">
-            {currentProj.name}
-          </h3>
-
-          <p className="text-sm font-medium opacity-85 leading-relaxed mb-4">
-            {currentProj.desc}
-          </p>
-
-          <Link
-            href={currentProj.url}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold pointer-events-auto shadow-md"
-            style={{
-              backgroundColor: currentProj.textColor,
-              color: currentProj.bgColor,
-            }}
-          >
-            <span>{currentProj.isCta ? "Réserver un appel" : "Voir le projet"}</span>
-            <ArrowRight className="w-3.5 h-3.5" />
-          </Link>
-        </div>
-      )}
     </section>
   );
 }

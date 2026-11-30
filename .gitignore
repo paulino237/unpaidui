@@ -8,3 +8,4 @@ www/showcase/**/*.mp4
 www/showcase/videos/
 # pro templates live in their own repository
 /pro/
+.env*

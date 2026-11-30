@@ -1,72 +1,148 @@
+"use client";
+
+import { useEffect, useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 export function SiteFooter() {
+  const footerRef = useRef<HTMLElement | null>(null);
+  const wordmarkRef = useRef<HTMLImageElement | null>(null);
+  const wrapRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const footer = footerRef.current;
+    const wordmark = wordmarkRef.current;
+    if (!footer || !wordmark) return;
+
+    gsap.set(wordmark, { y: 80, opacity: 0 });
+
+    gsap.to(wordmark, {
+      y: 0,
+      opacity: 1,
+      ease: "none",
+      scrollTrigger: {
+        trigger: footer,
+        start: "top 80%",
+        end: "bottom bottom",
+        scrub: 1,
+      },
+    });
+  }, []);
+
   return (
-    <footer className="foot bg-[#F1EDE6] text-[#0B0710] pt-24 pb-12 relative z-10" data-bg="#f1ede6">
-      <div className="wrap max-w-[1440px] mx-auto px-6 lg:px-12">
-        <nav className="foot-cols grid grid-cols-2 sm:grid-cols-4 gap-12 pb-20 border-b border-[#0b0710]/10" aria-label="Services">
+    <footer
+      ref={footerRef}
+      className="foot"
+      data-bg="#f1ede6"
+      style={{
+        background: "#f1ede6",
+        borderRadius: "48px 48px 0 0",
+        marginTop: "-48px",
+        position: "relative",
+        zIndex: 10,
+        overflow: "hidden",
+        paddingTop: "clamp(60px,8vw,120px)",
+        paddingBottom: 0,
+      }}
+    >
+      <div ref={wrapRef} className="wrap">
+        {/* Trust badges row */}
+        <div className="trust-b rv" style={{ marginBottom: "clamp(48px,6vw,80px)" }}>
+          <a
+            href="https://www.sortlist.fr"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="tb-sortlist"
+          >
+            <img src="/img/sortlist-badge.svg" alt="Sortlist Top Agency" />
+            <span className="t-score">
+              <svg viewBox="0 0 15 15" aria-hidden="true">
+                <path d="M7.5 1 9.3 6h5.2l-4.2 3.1 1.6 5-4.4-3.2L3.1 14.1l1.6-5L.5 6h5.2z" />
+              </svg>
+              <b>4.9</b>
+              <span>/ 5</span>
+            </span>
+          </a>
+          <a
+            href="https://www.clutch.co"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="tb-cf"
+          >
+            <img src="/img/clutch-badge.svg" alt="Clutch" style={{ height: 26 }} />
+          </a>
+        </div>
+
+        <nav className="foot-cols rv" aria-label="Plan du site">
           <div>
-            <p className="micro uppercase text-xs font-bold text-[#8d8697] mb-6">Design</p>
-            <ul className="space-y-3 text-sm font-semibold">
-              <li><Link href="#services" className="hover:text-[#ff007f] transition-colors">Product Design</Link></li>
-              <li><Link href="#services" className="hover:text-[#ff007f] transition-colors">App mobile</Link></li>
-              <li><Link href="#services" className="hover:text-[#ff007f] transition-colors">Site internet</Link></li>
-              <li><Link href="#services" className="hover:text-[#ff007f] transition-colors">Landing page</Link></li>
-              <li><Link href="#services" className="hover:text-[#ff007f] transition-colors">Identité de marque</Link></li>
-              <li><Link href="#services" className="hover:text-[#ff007f] transition-colors">Pitch deck</Link></li>
+            <p className="micro">Design</p>
+            <ul>
+              <li><Link href="#services">Product Design</Link></li>
+              <li><Link href="#services">App mobile</Link></li>
+              <li><Link href="#services">Site internet</Link></li>
+              <li><Link href="#services">Landing page</Link></li>
+              <li><Link href="#services">Identité de marque</Link></li>
+              <li><Link href="#services">Pitch deck</Link></li>
             </ul>
           </div>
 
           <div>
-            <p className="micro uppercase text-xs font-bold text-[#8d8697] mb-6">Développement</p>
-            <ul className="space-y-3 text-sm font-semibold">
-              <li><Link href="#services" className="hover:text-[#5452e0] transition-colors">Webflow</Link></li>
-              <li><Link href="#services" className="hover:text-[#5452e0] transition-colors">WordPress</Link></li>
-              <li><Link href="#services" className="hover:text-[#5452e0] transition-colors">CMS headless</Link></li>
+            <p className="micro">Développement</p>
+            <ul>
+              <li><Link href="#services">Webflow</Link></li>
+              <li><Link href="#services">WordPress</Link></li>
+              <li><Link href="#services">CMS headless</Link></li>
             </ul>
           </div>
 
           <div>
-            <p className="micro uppercase text-xs font-bold text-[#8d8697] mb-6">Croissance</p>
-            <ul className="space-y-3 text-sm font-semibold">
-              <li><Link href="#services" className="hover:text-[#fbc22f] transition-colors">SEO</Link></li>
-              <li><Link href="#services" className="hover:text-[#fbc22f] transition-colors">GEO</Link></li>
-              <li><Link href="#services" className="hover:text-[#fbc22f] transition-colors">Audit SEO</Link></li>
-              <li><Link href="#services" className="hover:text-[#fbc22f] transition-colors">CRO</Link></li>
+            <p className="micro">Croissance</p>
+            <ul>
+              <li><Link href="#services">SEO</Link></li>
+              <li><Link href="#services">GEO</Link></li>
+              <li><Link href="#services">Audit SEO</Link></li>
+              <li><Link href="#services">CRO</Link></li>
             </ul>
           </div>
 
           <div>
-            <p className="micro uppercase text-xs font-bold text-[#8d8697] mb-6">Rainboow</p>
-            <ul className="space-y-3 text-sm font-semibold">
-              <li><Link href="#realisations" className="hover:text-[#b61bd1] transition-colors">Projets</Link></li>
-              <li><Link href="#offre" className="hover:text-[#b61bd1] transition-colors">Tarifs</Link></li>
-              <li><Link href="#manifeste" className="hover:text-[#b61bd1] transition-colors">À propos</Link></li>
-              <li><Link href="#faq" className="hover:text-[#b61bd1] transition-colors">FAQ</Link></li>
+            <p className="micro">Rainboow</p>
+            <ul>
+              <li><Link href="#realisations">Projets</Link></li>
+              <li><Link href="#offre">Tarifs</Link></li>
+              <li><Link href="#manifeste">À propos</Link></li>
+              <li><Link href="#faq">Blog</Link></li>
             </ul>
           </div>
         </nav>
 
-        <div className="bar flex flex-col sm:flex-row justify-between items-center gap-6 py-8 text-xs font-semibold text-[#8d8697]">
+        <div className="bar micro rv">
           <span>Commandez votre licorne · © 2026 Rainboow</span>
-          <nav className="flex items-center gap-6">
-            <Link href="/" className="hover:text-[#0b0710] transition-colors">Accueil</Link>
-            <a href="https://cal.com/rainboow/30min" target="_blank" rel="noopener noreferrer" className="hover:text-[#0b0710] transition-colors">Prendre rendez-vous</a>
-            <Link href="/" className="hover:text-[#0b0710] transition-colors">Mentions légales</Link>
+          <nav>
+            <Link href="/">Accueil</Link>
+            <a
+              href="https://cal.com/rainboow/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Prendre rendez-vous
+            </a>
+            <Link href="/">Mentions légales</Link>
           </nav>
         </div>
-
-        <div className="w-full pt-8">
-          <Image
-            src="/img/footer-logo.svg"
-            alt="Rainboow"
-            width={1440}
-            height={280}
-            className="w-full h-auto object-contain opacity-90"
-          />
-        </div>
       </div>
+
+      <img
+        ref={wordmarkRef}
+        className="wordmark"
+        src="/img/footer-logo.svg"
+        alt="Rainboow"
+        style={{ display: "block" }}
+      />
     </footer>
   );
 }

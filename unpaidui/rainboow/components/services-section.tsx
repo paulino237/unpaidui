@@ -1,4 +1,15 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
 export function ServicesSection() {
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const trackRef = useRef<HTMLDivElement | null>(null);
+
   const services = [
     {
       num: "01",
@@ -50,8 +61,38 @@ export function ServicesSection() {
     },
   ];
 
+  useEffect(() => {
+    const sec = sectionRef.current;
+    const track = trackRef.current;
+    if (!sec || !track) return;
+
+    const mm = gsap.matchMedia();
+    mm.add("(min-width: 768px)", () => {
+      gsap.to(track, {
+        x: () =>
+          -(track.scrollWidth - (window.innerWidth - track.offsetLeft) + Math.max(24, window.innerWidth * 0.04)),
+        ease: "none",
+        scrollTrigger: {
+          trigger: sec,
+          start: () => (sec.offsetHeight > window.innerHeight + 2 ? "bottom bottom" : "top top"),
+          end: () => `+=${track.scrollWidth}`,
+          pin: true,
+          scrub: 1,
+          invalidateOnRefresh: true,
+        },
+      });
+    });
+
+    return () => mm.revert();
+  }, []);
+
   return (
-    <section className="show on-dark bg-[#0B0710] text-[#f4f0ea] py-36 relative z-10" id="services">
+    <section
+      ref={sectionRef}
+      className="show on-dark bg-[#0B0710] text-[#f4f0ea] py-36 relative z-10 overflow-hidden"
+      id="services"
+      data-bg="#000000"
+    >
       <div className="wrap max-w-[1440px] mx-auto px-6 lg:px-12">
         <div className="intro mb-16">
           <span className="label micro uppercase tracking-wider text-xs font-bold text-[#8d8697] mb-4 block">
@@ -65,11 +106,14 @@ export function ServicesSection() {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div
+          ref={trackRef}
+          className="flex flex-col md:flex-row gap-8 w-max will-change-transform"
+        >
           {services.map((s) => (
             <article
               key={s.num}
-              className="pcard rounded-[36px] p-8 sm:p-10 flex flex-col justify-between min-h-[380px] shadow-xl transition-transform hover:-translate-y-1 duration-300"
+              className="pcard rounded-[36px] p-8 sm:p-10 flex flex-col justify-between w-[85vw] max-w-[500px] h-[360px] sm:h-[400px] shadow-2xl flex-none"
               style={{
                 backgroundColor: s.bgColor,
                 color: s.textColor,
