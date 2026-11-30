@@ -8,10 +8,12 @@ import { TestimonialsSection } from "@/components/testimonials-section";
 import { FaqSection } from "@/components/faq-section";
 import { CtaSection } from "@/components/cta-section";
 import { SiteFooter } from "@/components/site-footer";
+import { PageAnimations } from "@/components/page-animations";
 
 export default function Home() {
   return (
     <main className="relative min-h-screen selection:bg-[#ff007f] selection:text-white">
+      <PageAnimations />
       <SiteHeader />
       <HeroStage />
       <ManifestoSection />

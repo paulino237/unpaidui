@@ -159,7 +159,7 @@ export function HeroStage() {
       .set({}, {}, 1.05);
 
     return () => {
-      ScrollTrigger.getAll().forEach((t) => t.kill());
+      tl.kill();
     };
   }, []);
 

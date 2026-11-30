@@ -53,12 +53,12 @@ export function SiteFooter() {
         {/* Trust badges row */}
         <div className="trust-b rv" style={{ marginBottom: "clamp(48px,6vw,80px)" }}>
           <a
-            href="https://www.sortlist.fr"
+            href="https://www.sortlist.be/fr/agency/rainboow"
             target="_blank"
             rel="noopener noreferrer"
             className="tb-sortlist"
           >
-            <img src="/img/sortlist-badge.svg" alt="Sortlist Top Agency" />
+            <img src="/img/badges/sortlist.png" alt="Sortlist" />
             <span className="t-score">
               <svg viewBox="0 0 15 15" aria-hidden="true">
                 <path d="M7.5 1 9.3 6h5.2l-4.2 3.1 1.6 5-4.4-3.2L3.1 14.1l1.6-5L.5 6h5.2z" />
@@ -68,12 +68,12 @@ export function SiteFooter() {
             </span>
           </a>
           <a
-            href="https://www.clutch.co"
+            href="https://finsweet.com/client-first/certification/certified-experts/cf-00461"
             target="_blank"
             rel="noopener noreferrer"
             className="tb-cf"
           >
-            <img src="/img/clutch-badge.svg" alt="Clutch" style={{ height: 26 }} />
+            <img src="/img/badges/client-first.svg" alt="Finsweet Client-First" style={{ height: 26 }} />
           </a>
         </div>
 

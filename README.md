@@ -28,6 +28,7 @@
 | <a href="unpaidui/kilowatt"><img src="showcase/kilowatt.jpg" width="320" alt="Kilowatt" /></a> | **[Kilowatt](unpaidui/kilowatt)** | Smart home energy management & tariff automation — 24h interactive solar scrubber & isometric grid | `Next.js` `Tailwind` |
 | <a href="unpaidui/hairlineui"><img src="showcase/hairlineui.jpg" width="320" alt="Hairline UI" /></a> | **[Hairline UI](unpaidui/hairlineui)** | Design engineer UI component library — 16 live interactive micro-widgets, 3D hero carousel & redesign slider | `Next.js` `Tailwind` `Motion` |
 | <a href="unpaidui/laboiteaslides"><img src="showcase/laboiteaslides.jpg" width="320" alt="La Boite a Slides" /></a> | **[La Boîte à Slides](unpaidui/laboiteaslides)** | Premium presentation agency — 3D crystal prism hero, editorial typography & ISO 9001 showcase | `Next.js` `Tailwind` `Three.js` |
+| <a href="unpaidui/rainboow"><img src="showcase/rainboow.jpg" width="320" alt="Rainboow" /></a> | **[Rainboow](unpaidui/rainboow)** | French design & Webflow/Astro growth agency — interactive 3D gradient tube ribbon hero & case studies | `Next.js` `Tailwind` `Three.js` |
 
 ## Run locally
 
