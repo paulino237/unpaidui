@@ -1,0 +1,8 @@
+# Default code owner for all pull requests
+* @paulino237
+
+# Protected repository governance, documentation, and CI files
+/README.md @paulino237
+/LICENSE @paulino237
+/CONTRIBUTING.md @paulino237
+/.github/ @paulino237

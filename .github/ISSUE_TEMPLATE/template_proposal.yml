@@ -1,0 +1,36 @@
+name: Template Proposal
+description: Suggest a new landing page template to add to UnpaidUI
+title: "[Proposal]: "
+labels: ["enhancement", "template-proposal"]
+body:
+  - type: input
+    id: template-name
+    attributes:
+      label: Template Name
+      description: Short, descriptive name for the proposed template
+      placeholder: e.g. Nova Studio
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Concept & Design Direction
+      description: Describe the target industry, layout style, key sections, and interactive elements.
+    validations:
+      required: true
+  - type: input
+    id: reference-url
+    attributes:
+      label: Inspiration / Reference URL (optional)
+      placeholder: https://...
+  - type: input
+    id: stack
+    attributes:
+      label: Suggested Stack
+      placeholder: e.g. Next.js, Tailwind CSS, Three.js
+  - type: checkboxes
+    id: willing-to-pr
+    attributes:
+      label: Implementation
+      options:
+        - label: I would like to implement this template and submit a Pull Request

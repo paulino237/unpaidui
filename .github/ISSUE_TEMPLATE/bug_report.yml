@@ -1,0 +1,36 @@
+name: Bug Report
+description: Report a bug or build issue in one of the templates
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: template
+    attributes:
+      label: Affected Template
+      description: Which folder under unpaidui/ is affected?
+      placeholder: e.g. unpaidui/rainboow
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug or error clearly.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. cd unpaidui/...
+        2. pnpm install && pnpm build
+        3. See error...
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node.js version, pnpm version, and browser (if UI bug)
+      placeholder: "macOS, Node 22, pnpm 9, Chrome"

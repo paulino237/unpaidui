@@ -1,0 +1,98 @@
+name: PR Validation
+
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  governance:
+    name: Governance & Hygiene Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check restricted files and build artifacts
+        shell: bash
+        run: |
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          CHANGED_FILES=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA")
+
+          echo "Changed files:"
+          echo "$CHANGED_FILES"
+
+          if [ "${{ github.actor }}" != "paulino237" ]; then
+            if echo "$CHANGED_FILES" | grep -qx "README.md"; then
+              echo "::error::Contributors must not modify README.md. The maintainer updates the template gallery after merging."
+              exit 1
+            fi
+          fi
+
+          if echo "$CHANGED_FILES" | grep -qE '(^|/)(node_modules|\.next|\.nuxt|\.vercel)/|(^|/)\.env(\.|$)'; then
+            echo "::error::Build artifacts or environment files (node_modules, .next, .vercel, .env*) must not be committed."
+            exit 1
+          fi
+
+  build-templates:
+    name: Build Changed Templates
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Detect changed templates
+        id: changed
+        shell: bash
+        run: |
+          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          HEAD_SHA="${{ github.event.pull_request.head.sha }}"
+          DIRS=$(git diff --name-only "$BASE_SHA" "$HEAD_SHA" \
+            | grep -E '^unpaidui/[^/]+/' \
+            | cut -d/ -f1,2 \
+            | sort -u)
+
+          VALID_DIRS=""
+          for dir in $DIRS; do
+            if [ -f "$dir/package.json" ]; then
+              VALID_DIRS="$VALID_DIRS $dir"
+            fi
+          done
+
+          VALID_DIRS=$(echo "$VALID_DIRS" | xargs)
+          echo "dirs=$VALID_DIRS" >> "$GITHUB_OUTPUT"
+          echo "Detected buildable templates: $VALID_DIRS"
+
+      - name: Setup pnpm
+        if: steps.changed.outputs.dirs != ''
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+
+      - name: Setup Node.js
+        if: steps.changed.outputs.dirs != ''
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'pnpm'
+
+      - name: Install and build changed templates
+        if: steps.changed.outputs.dirs != ''
+        shell: bash
+        run: |
+          for dir in ${{ steps.changed.outputs.dirs }}; do
+            echo "=========================================="
+            echo "Building $dir"
+            echo "=========================================="
+            (
+              cd "$dir"
+              pnpm install --no-frozen-lockfile
+              pnpm build
+            )
+          done
