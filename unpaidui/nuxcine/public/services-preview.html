@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuxcine - Nos Services</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin: 0; padding: 0; background: #000000; color: #ffffff; overflow-x: hidden; }
+  </style>
+</head>
+<body>
+
+<!-- ======================================================= -->
+<!-- SECTION NOS SERVICES (BENTO EDITORIAL - CHARTE NUXCINE) -->
+<!-- ======================================================= -->
+<section id="Nos-services" class="nux-ref-services" aria-labelledby="nux-ref-title">
+  <style>
+    .nux-ref-services {
+      --ref-bg: #000000;
+      --ref-card: #070707;
+      --ref-card-hover: #0e0e0e;
+      --ref-ink: #ffffff;
+      --ref-muted: #9ca3af;
+      --ref-accent: #ffb906;
+      --ref-border: rgba(255, 255, 255, 0.11);
+      position: relative;
+      background-color: var(--ref-bg);
+      color: var(--ref-ink);
+      padding: 6.5rem 5%;
+      font-family: 'Plus Jakarta Sans', 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      box-sizing: border-box;
+      overflow: hidden;
+    }
+
+    .nux-ref-services * {
+      box-sizing: border-box;
+    }
+
+    .nux-ref-wrap {
+      max-width: 1320px;
+      margin: 0 auto;
+    }
+
+    /* Editorial Top Header matching reference image */
+    .nux-ref-header {
+      margin-bottom: 3.25rem;
+    }
+
+    .nux-ref-title {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-weight: 400;
+      font-size: clamp(2.75rem, 5.4vw, 4.75rem);
+      line-height: 0.96;
+      letter-spacing: -0.025em;
+      color: var(--ref-ink);
+      margin: 0 0 0.35rem 0;
+    }
+
+    .nux-ref-row2 {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    .nux-ref-subtitle {
+      font-size: 0.98rem;
+      line-height: 1.55;
+      color: var(--ref-muted);
+      max-width: 470px;
+      margin: 0.65rem 0 0 0;
+      font-weight: 400;
+    }
+
+    .nux-ref-title-italic {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+      font-size: clamp(2.75rem, 5.4vw, 4.75rem);
+      line-height: 0.96;
+      letter-spacing: -0.02em;
+      color: var(--ref-accent);
+      margin: 0;
+      text-align: right;
+    }
+
+    @media (max-width: 900px) {
+      .nux-ref-row2 {
+        flex-direction: column-reverse;
+        gap: 1rem;
+      }
+      .nux-ref-title-italic {
+        text-align: left;
+      }
+    }
+
+    /* Main 3-Column Bento Grid: Tall Left Image + Right 2x2 Cards */
+    .nux-ref-bento {
+      display: grid;
+      grid-template-columns: 1fr 1.02fr 1.02fr;
+      grid-template-rows: auto auto;
+      gap: 1.25rem;
+      align-items: stretch;
+    }
+
+    @media (max-width: 1080px) {
+      .nux-ref-bento {
+        grid-template-columns: 1fr 1fr;
+      }
+      .nux-ref-visual {
+        grid-column: 1 / -1;
+        min-height: 360px !important;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .nux-ref-bento {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    /* Tall Left Nuxcine Image Box */
+    .nux-ref-visual {
+      grid-row: 1 / span 2;
+      position: relative;
+      border-radius: 26px;
+      overflow: hidden;
+      min-height: 520px;
+      background: #0d0f14;
+      border: 1px solid var(--ref-border);
+      display: flex;
+      align-items: flex-end;
+      padding: 1.75rem;
+    }
+
+    .nux-ref-visual-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nux-ref-visual:hover .nux-ref-visual-img {
+      transform: scale(1.04);
+    }
+
+    .nux-ref-visual-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 35%, rgba(0, 0, 0, 0.82) 100%);
+      pointer-events: none;
+    }
+
+    .nux-ref-visual-cta {
+      position: relative;
+      z-index: 3;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.75rem 1.35rem;
+      border-radius: 999px;
+      background: var(--ref-accent);
+      color: #000000;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      text-decoration: none;
+      box-shadow: 0 10px 28px rgba(255, 185, 6, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .nux-ref-visual-cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(255, 185, 6, 0.4);
+    }
+
+    /* Right 2x2 Service Cards (Dark Nuxcine Palette) */
+    .nux-ref-card {
+      background: var(--ref-card);
+      border-radius: 26px;
+      padding: 2rem 1.85rem 1.75rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 250px;
+      border: 1px solid var(--ref-border);
+      transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+    }
+
+    .nux-ref-card:hover {
+      background: var(--ref-card-hover);
+      border-color: rgba(255, 185, 6, 0.4);
+      transform: translateY(-3px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.6);
+    }
+
+    .nux-ref-kicker {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ref-accent);
+      margin: 0 0 0.65rem 0;
+    }
+
+    .nux-ref-card-title {
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: var(--ref-ink);
+      margin: 0 0 0.65rem 0;
+    }
+
+    .nux-ref-card-desc {
+      font-size: 0.875rem;
+      line-height: 1.55;
+      color: var(--ref-muted);
+      margin: 0 0 1.75rem 0;
+      font-weight: 400;
+    }
+
+    /* Bottom Pill Badges (Dark Mode) */
+    .nux-ref-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: auto;
+    }
+
+    .nux-ref-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      background: #0d0d0d;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 999px;
+      padding: 0.45rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: #e5e7eb;
+    }
+
+    .nux-ref-pill svg {
+      width: 14px;
+      height: 14px;
+      color: var(--ref-accent);
+      flex-shrink: 0;
+    }
+  </style>
+
+  <div class="nux-ref-wrap">
+    <!-- Editorial Header -->
+    <div class="nux-ref-header">
+      <h2 id="nux-ref-title" class="nux-ref-title">Des solutions pensées pour ce que</h2>
+      <div class="nux-ref-row2">
+        <p class="nux-ref-subtitle">
+          Un bon produit ou service ne suffit plus, il a besoin d’une histoire portée par l’émotion pour être véritablement sublimé.
+        </p>
+        <p class="nux-ref-title-italic">vous voulez sublimer</p>
+      </div>
+    </div>
+
+    <!-- 3-Column Bento Grid -->
+    <div class="nux-ref-bento">
+      <!-- Left Tall Nuxcine Image Box -->
+      <div class="nux-ref-visual">
+        <img
+          src="/cdn.prod.website-files.com/6668fe644523830a12876214/66c3a344e7eee7347edf9239_Frame 198-p-1080.png"
+          alt="NuxCine Studio"
+          class="nux-ref-visual-img"
+        >
+        <div class="nux-ref-visual-overlay"></div>
+        <a href="/contact-us" class="nux-ref-visual-cta">
+          <span>Travaillons ensemble</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="7" y1="17" x2="17" y2="7"></line>
+            <polyline points="7 7 17 7 17 17"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Card 1: Ingénierie logicielle -->
+      <div class="nux-ref-card">
+        <div>
+          <p class="nux-ref-kicker">WEB &amp; SUR-MESURE</p>
+          <h3 class="nux-ref-card-title">Ingénierie logicielle</h3>
+          <p class="nux-ref-card-desc">
+            Sites web modernes, performants et personnalisés, pensés pour offrir une expérience fluide et accompagner votre croissance.
+          </p>
+        </div>
+        <div class="nux-ref-pills">
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            2-4 semaines
+          </span>
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            Sur-mesure
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 2: Marketing & Stratégie numérique -->
+      <div class="nux-ref-card">
+        <div>
+          <p class="nux-ref-kicker">ACQUISITION &amp; IMPACT</p>
+          <h3 class="nux-ref-card-title">Marketing &amp; Stratégie</h3>
+          <p class="nux-ref-card-desc">
+            Stratégies marketing ciblées, campagnes publicitaires à fort impact et analyse de performance pour engager votre audience.
+          </p>
+        </div>
+        <div class="nux-ref-pills">
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            Suivi continu
+          </span>
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            Croissance &amp; ROI
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 3: Création visuelle & vidéo -->
+      <div class="nux-ref-card">
+        <div>
+          <p class="nux-ref-kicker">STUDIO &amp; PRODUCTION</p>
+          <h3 class="nux-ref-card-title">Création visuelle &amp; vidéo</h3>
+          <p class="nux-ref-card-desc">
+            Vidéos professionnelles, animations dynamiques et visuels accrocheurs pour vos réseaux sociaux et campagnes publicitaires.
+          </p>
+        </div>
+        <div class="nux-ref-pills">
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            1-3 semaines
+          </span>
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            4K &amp; Motion
+          </span>
+        </div>
+      </div>
+
+      <!-- Card 4: Branding & Design -->
+      <div class="nux-ref-card">
+        <div>
+          <p class="nux-ref-kicker">IDENTITÉ &amp; UNIVERS</p>
+          <h3 class="nux-ref-card-title">Branding &amp; Design</h3>
+          <p class="nux-ref-card-desc">
+            Identités visuelles fortes et mémorables : logos, emballages et supports publicitaires pour un univers stratégique et durable.
+          </p>
+        </div>
+        <div class="nux-ref-pills">
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            3-5 semaines
+          </span>
+          <span class="nux-ref-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path><line x1="7" y1="7" x2="7.01" y2="7"></line></svg>
+            Identité complète
+          </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ======================================================= -->
+
+</body>
+</html>
