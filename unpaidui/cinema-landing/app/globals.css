@@ -1,0 +1,56 @@
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #000000 !important;
+  --background-muted: #000000 !important;
+  --foreground: #f5f5f7;
+  --foreground-muted: #8e8e93;
+  --foreground-reading: #cfcecf;
+  --brand: #ffb906;
+  --brand-muted: #ffd15c;
+  --border: rgba(255, 255, 255, 0.1);
+  --border-muted: rgba(255, 255, 255, 0.05);
+  --surface: #0a0a0c;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+}
+
+.bg-background,
+.bg-background-muted,
+section[data-theme="dark"] {
+  background-color: #000000 !important;
+}
+
+html,
+body,
+main {
+  margin: 0;
+  padding: 0;
+  background-color: #000000 !important;
+  color: #f5f5f7;
+  overflow-x: hidden;
+}
+
+body::before {
+  display: none !important;
+}
+
+@keyframes marqueeLoop {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeLoop 28s linear infinite;
+}
+
+@keyframes heroWordMarquee {
+  to { transform: translateX(-50%); }
+}
+
+.hero-word-marquee {
+  display: flex;
+  white-space: nowrap;
+  animation: heroWordMarquee 3s linear infinite;
+}

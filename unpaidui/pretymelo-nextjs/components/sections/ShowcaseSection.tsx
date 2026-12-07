@@ -82,7 +82,8 @@ export function ShowcaseSection() {
     }
   };
 
-  const progressRatio = current.durationSec > 0 ? elapsed / current.durationSec : 0;
+  const progressRatio =
+    current.durationSec > 0 ? elapsed / current.durationSec : 0;
 
   return (
     <section
@@ -114,8 +115,17 @@ export function ShowcaseSection() {
           }}
         >
           {/* Left column: Heading + 4 interactive tracks + CTA */}
-          <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-start", gap: "28px" }}>
-            <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "flex-start",
+              gap: "28px",
+            }}
+          >
+            <div
+              style={{ display: "flex", flexDirection: "column", gap: "14px" }}
+            >
               <h2
                 className="chakra-heading"
                 style={{
@@ -127,8 +137,7 @@ export function ShowcaseSection() {
                   margin: 0,
                 }}
               >
-                Ils ont créé ça avec{" "}
-                <br />
+                Ils ont créé ça avec <br />
                 <span style={{ color: "#7c3aed" }}>pretymelo</span>
               </h2>
               <p
@@ -140,11 +149,20 @@ export function ShowcaseSection() {
                   margin: 0,
                 }}
               >
-                Écoutez les créations officielles générées en quelques secondes avec notre Studio.
+                Écoutez les créations officielles générées en quelques secondes
+                avec notre Studio.
               </p>
             </div>
 
-            <div style={{ width: "100%", maxWidth: "512px", display: "flex", flexDirection: "column", gap: "10px" }}>
+            <div
+              style={{
+                width: "100%",
+                maxWidth: "512px",
+                display: "flex",
+                flexDirection: "column",
+                gap: "10px",
+              }}
+            >
               {TRACKS.map((track, idx) => {
                 const active = idx === activeIdx;
                 return (
@@ -163,7 +181,9 @@ export function ShowcaseSection() {
                       cursor: "pointer",
                       transition: "all 0.2s ease",
                       backgroundColor: active ? "#f5f3ff" : "#f7f7f9",
-                      border: active ? "1px solid #c4b5fd" : "1px solid #ebebf0",
+                      border: active
+                        ? "1px solid #c4b5fd"
+                        : "1px solid #ebebf0",
                     }}
                   >
                     <div
@@ -179,7 +199,12 @@ export function ShowcaseSection() {
                       <img
                         src={track.cover}
                         alt={track.title}
-                        style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                        style={{
+                          width: "100%",
+                          height: "100%",
+                          objectFit: "cover",
+                          display: "block",
+                        }}
                       />
                     </div>
                     <div style={{ flex: 1, minWidth: 0 }}>
@@ -207,7 +232,14 @@ export function ShowcaseSection() {
                         {track.meta}
                       </div>
                     </div>
-                    <span style={{ fontSize: "12px", fontWeight: 500, color: "#6b6b76", flexShrink: 0 }}>
+                    <span
+                      style={{
+                        fontSize: "12px",
+                        fontWeight: 500,
+                        color: "#6b6b76",
+                        flexShrink: 0,
+                      }}
+                    >
                       {track.duration}
                     </span>
                   </button>
@@ -233,7 +265,16 @@ export function ShowcaseSection() {
               }}
             >
               <span>Créer la mienne</span>
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
                 <path d="M5 12h14" />
                 <path d="m12 5 7 7-7 7" />
               </svg>
@@ -268,8 +309,10 @@ export function ShowcaseSection() {
                   backgroundPosition: "center",
                   filter: "blur(60px) saturate(1.6)",
                   opacity: 0.42,
-                  maskImage: "linear-gradient(to bottom, black 35%, transparent 100%)",
-                  WebkitMaskImage: "linear-gradient(to bottom, black 35%, transparent 100%)",
+                  maskImage:
+                    "linear-gradient(to bottom, black 35%, transparent 100%)",
+                  WebkitMaskImage:
+                    "linear-gradient(to bottom, black 35%, transparent 100%)",
                 }}
               />
 
@@ -297,13 +340,24 @@ export function ShowcaseSection() {
                   <img
                     src={current.cover}
                     alt={current.title}
-                    style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+                    style={{
+                      width: "100%",
+                      height: "100%",
+                      objectFit: "cover",
+                      display: "block",
+                    }}
                   />
                 </div>
               </div>
 
               {/* Track Title & Meta */}
-              <div style={{ position: "relative", zIndex: 10, marginBottom: "20px" }}>
+              <div
+                style={{
+                  position: "relative",
+                  zIndex: 10,
+                  marginBottom: "20px",
+                }}
+              >
                 <h3
                   style={{
                     fontSize: "24px",
@@ -315,13 +369,28 @@ export function ShowcaseSection() {
                 >
                   {current.title}
                 </h3>
-                <p style={{ fontSize: "14px", color: "#6b6b76", marginTop: "4px", marginBottom: 0 }}>
+                <p
+                  style={{
+                    fontSize: "14px",
+                    color: "#6b6b76",
+                    marginTop: "4px",
+                    marginBottom: 0,
+                  }}
+                >
                   {current.meta}
                 </p>
               </div>
 
               {/* Play Button + Waveform */}
-              <div style={{ position: "relative", zIndex: 10, display: "flex", alignItems: "center", gap: "16px" }}>
+              <div
+                style={{
+                  position: "relative",
+                  zIndex: 10,
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "16px",
+                }}
+              >
                 <button
                   type="button"
                   onClick={() => setIsPlaying((p) => !p)}
@@ -342,19 +411,45 @@ export function ShowcaseSection() {
                   }}
                 >
                   {isPlaying ? (
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                    >
                       <rect x="6" y="4" width="4" height="16" rx="1" />
                       <rect x="14" y="4" width="4" height="16" rx="1" />
                     </svg>
                   ) : (
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style={{ marginLeft: "2px" }}>
+                    <svg
+                      width="20"
+                      height="20"
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      style={{ marginLeft: "2px" }}
+                    >
                       <polygon points="6 3 20 12 6 21 6 3" />
                     </svg>
                   )}
                 </button>
 
-                <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "6px" }}>
-                  <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", height: "48px", gap: "3px" }}>
+                <div
+                  style={{
+                    flex: 1,
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "6px",
+                  }}
+                >
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      height: "48px",
+                      gap: "3px",
+                    }}
+                  >
                     {WAVE_BARS.map((h, i) => {
                       const activeBar = i / WAVE_BARS.length <= progressRatio;
                       return (
@@ -371,7 +466,15 @@ export function ShowcaseSection() {
                       );
                     })}
                   </div>
-                  <div style={{ display: "flex", justifyContent: "space-between", fontSize: "12px", fontWeight: 500, color: "#6b6b76" }}>
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      fontSize: "12px",
+                      fontWeight: 500,
+                      color: "#6b6b76",
+                    }}
+                  >
                     <span>{formatTime(elapsed)}</span>
                     <span>{current.duration}</span>
                   </div>

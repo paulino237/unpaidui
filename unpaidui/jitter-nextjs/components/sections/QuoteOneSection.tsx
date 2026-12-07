@@ -1,7 +1,311 @@
 export function QuoteOneSection() {
   return (
     <>
-      <section className="_collaborationCards_xy87a_1 _hasItems_xy87a_15 _collaborationCards_1pbcf_21" data-sentry-component="CollaborationCards" data-sentry-source-file="CollaborationCards.tsx"><div className="parallax-container"><header className="_hero_xerso_1 section-centered-header _dark_xerso_35 _titleL_xerso_41 _skipSpacing_xerso_9 _header_xy87a_138" data-sentry-element="SectionTag" data-sentry-component="SectionCenteredHeader" data-sentry-source-file="SectionCenteredHeader.tsx"><div><div className="_container_1vxje_1 container" data-sentry-element="Container" data-sentry-source-file="Container.tsx" data-sentry-component="Container"><div className="_tagWrapper_xerso_319 section-centered-header-tag"><span className="_pillTag_1hr1d_1 pill-tag m grey" data-sentry-element="TAG" data-sentry-component="PillTag" data-sentry-source-file="PillTag.tsx"><div><h3>Creative range</h3></div></span></div><h2 className="_title_xerso_41 section-centered-header-title h2">Supercharge your<br />creativity</h2><div><div className="_text_xerso_278 section-centered-header-description"><h3><strong>Jitter combines powerful animation features with intuitive controls and natural language</strong> so you can easily deliver work you’re proud of.</h3></div></div><div className="_buttonWrapper_xerso_320 section-centered-header-button"><a className="_link_wlsqn_1 link button _button_ruopi_1 _black_ruopi_73 _medium_ruopi_156" aria-disabled="false" href="/product/" data-discover="true"><span className="_inner_ruopi_21 button-inner" data-sentry-component="ButtonInner" data-sentry-source-file="Button.tsx">Explore all the features</span></a></div></div></div></header><div className="_container_1vxje_1 container _container_xy87a_40" data-sentry-component="Container" data-sentry-source-file="Container.tsx"><div className="_inner_xy87a_67"><div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250" data-sentry-component="CollaborationCard" data-sentry-source-file="CollaborationCard.tsx"><div className="_cardHeader_gehau_35"><div className="_media_nzk6t_1 media" data-sentry-component="Media" data-sentry-source-file="Media.tsx"><div className="_video_ysj0y_1 video" style={{"aspectRatio": "410 / 342"}} data-sentry-component="Video" data-sentry-source-file="Video.tsx"></div></div></div><div className="_cardContent_gehau_90"><h3 className="_cardTitle_gehau_139">The complete animation suite</h3><p className="_cardDescription_gehau_168">Jump into a familiar interface and start creating instantly — with every effect and preset you can think of just one click away.</p></div></div><div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250" data-sentry-component="CollaborationCard" data-sentry-source-file="CollaborationCard.tsx"><div className="_cardHeader_gehau_35"><div className="_media_nzk6t_1 media" data-sentry-component="Media" data-sentry-source-file="Media.tsx"><div className="_video_ysj0y_1 video" style={{"aspectRatio": "410 / 342"}} data-sentry-component="Video" data-sentry-source-file="Video.tsx"></div></div></div><div className="_cardContent_gehau_90"><span className="_tag_gehau_116">new</span><h3 className="_cardTitle_gehau_139 _cardTitleHasTag_gehau_152"><span className="_tag_gehau_116" aria-label="hidden">new</span>Custom AI effects</h3><p className="_cardDescription_gehau_168">Turn ideas into signature animations with just a prompt. Build your own tools and effects with Jitter AI, then tweak and reuse them so everything stays on-brand.</p></div></div><div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250" data-sentry-component="CollaborationCard" data-sentry-source-file="CollaborationCard.tsx"><div className="_cardHeader_gehau_35"><div className="_media_nzk6t_1 media" data-sentry-component="Media" data-sentry-source-file="Media.tsx"><div className="_imageContainer_28ulh_1 image" data-sentry-component="Image" data-sentry-source-file="Image.tsx" style={{"aspectRatio": "410 / 342"}}><img loading="lazy" sizes="100vw" className="_image_28ulh_1 _loaded_28ulh_21" src="/aw-cms/images/features/features-3.jpg" alt="Create infinite variations with AI" /></div></div></div><div className="_cardContent_gehau_90"><h3 className="_cardTitle_gehau_139">Create infinite variations with AI</h3><p className="_cardDescription_gehau_168">Explore infinite variations of your animated design in one click with AI, from fresh layouts to new motion ideas, all directly on your infinite canvas.</p></div></div><div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250" data-sentry-component="CollaborationCard" data-sentry-source-file="CollaborationCard.tsx"><div className="_cardHeader_gehau_35"><div className="_media_nzk6t_1 media" data-sentry-component="Media" data-sentry-source-file="Media.tsx"><div className="_video_ysj0y_1 video" style={{"aspectRatio": "410 / 342"}} data-sentry-component="Video" data-sentry-source-file="Video.tsx"></div></div></div><div className="_cardContent_gehau_90"><span className="_tag_gehau_116">new</span><h3 className="_cardTitle_gehau_139 _cardTitleHasTag_gehau_152"><span className="_tag_gehau_116" aria-label="hidden">new</span>Image → Video</h3><p className="_cardDescription_gehau_168">Turn any image into a video with AI to add depth to static assets and instantly make your scenes feel more alive with subtle movement.</p></div></div></div></div><header className="_detailsHeader_xy87a_148"><div className="_container_1vxje_1 container _detailsHeaderContainer_xy87a_162" data-sentry-component="Container" data-sentry-source-file="Container.tsx"><div className="_detailsHeaderCopy_xy87a_198"><h2 className="_detailsHeaderTitle_xy87a_210">Details worth<br />obsessing over</h2></div><div className="_detailsHeaderButton_xy87a_220"><a className="_link_wlsqn_1 link button _button_ruopi_1 _black_ruopi_73 _small_ruopi_150" aria-disabled="false" href="/product/" data-discover="true"><span className="_inner_ruopi_21 button-inner" data-sentry-component="ButtonInner" data-sentry-source-file="Button.tsx">Explore all features</span></a></div></div></header><div className="_container_1vxje_1 container _container_1ptqv_1 _detailsCards_xy87a_109 _detailsCardsWithHeader_xy87a_123" data-sentry-element="Container" data-sentry-component="Container" data-sentry-source-file="Container.tsx"><ul className="_list_1ptqv_68"><li className="_listElement_1ptqv_93" data-sentry-component="IconsListElement" data-sentry-source-file="IconsList.tsx"><h3 className="_listElementTitle_1ptqv_111"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" role="presentation" aria-hidden="true"><path fill="currentColor" fillRule="evenodd" d="M12.0109 3.90709 8.80548 9.00078h6.37832l-3.1729-5.09369Zm-.0602-2.26537c.2927-.01051.5831.05478.8431.18954.2601.13476.4809.33441.6411.5796l.0116.0182 3.6914 5.92604c.1665.24875.2645.53724.2838.83634.0199.30948-.0451.61851-.1882.89366-.1431.2751-.3587.5059-.6235.6673-.2648.1614-.5687.2473-.8788.2484H8.321c-.30188.0106-.60134-.0595-.86745-.2033-.27586-.149-.50513-.3714-.66247-.6426-.15734-.27117-.23662-.5806-.22906-.89404.00749-.31096.10016-.61386.26784-.87574L10.5419 2.4863c.1414-.2433.3411-.44784.5814-.59508.2497-.15305.5347-.239.8274-.2495ZM2 15c0-1.1046.89543-2 2-2h5c1.1046 0 2 .8954 2 2v5c0 1.1046-.8954 2-2 2H4c-1.10457 0-2-.8954-2-2v-5Zm7 0H4v5h5v-5Zm8.5 0c-1.3807 0-2.5 1.1193-2.5 2.5s1.1193 2.5 2.5 2.5 2.5-1.1193 2.5-2.5-1.1193-2.5-2.5-2.5ZM13 17.5c0-2.4853 2.0147-4.5 4.5-4.5s4.5 2.0147 4.5 4.5-2.0147 4.5-4.5 4.5-4.5-2.0147-4.5-4.5Z" clipRule="evenodd"></path></svg> Pen tool and morphing</h3><p className="_listElementText_1ptqv_127">Animate along curved paths and morph custom vector shapes.</p></li><li className="_listElement_1ptqv_93" data-sentry-component="IconsListElement" data-sentry-source-file="IconsList.tsx"><h3 className="_listElementTitle_1ptqv_111"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true"><path d="M6.075 17.075C6.35833 16.7917 6.5 16.4333 6.5 16C6.5 15.5667 6.35833 15.2083 6.075 14.925C5.79167 14.6417 5.43333 14.5 5 14.5C4.56667 14.5 4.20833 14.6417 3.925 14.925C3.64167 15.2083 3.5 15.5667 3.5 16C3.5 16.4333 3.64167 16.7917 3.925 17.075C4.20833 17.3583 4.56667 17.5 5 17.5C5.43333 17.5 5.79167 17.3583 6.075 17.075ZM9.7125 12.7125C9.90417 12.5208 10 12.2833 10 12C10 11.7167 9.90417 11.4792 9.7125 11.2875C9.52083 11.0958 9.28333 11 9 11C8.71667 11 8.47917 11.0958 8.2875 11.2875C8.09583 11.4792 8 11.7167 8 12C8 12.2833 8.09583 12.5208 8.2875 12.7125C8.47917 12.9042 8.71667 13 9 13C9.28333 13 9.52083 12.9042 9.7125 12.7125ZM9.7125 8.7125C9.90417 8.52083 10 8.28333 10 8C10 7.71667 9.90417 7.47917 9.7125 7.2875C9.52083 7.09583 9.28333 7 9 7C8.71667 7 8.47917 7.09583 8.2875 7.2875C8.09583 7.47917 8 7.71667 8 8C8 8.28333 8.09583 8.52083 8.2875 8.7125C8.47917 8.90417 8.71667 9 9 9C9.28333 9 9.52083 8.90417 9.7125 8.7125ZM3 21V19H21V21H3ZM6.075 9.075C6.35833 8.79167 6.5 8.43333 6.5 8C6.5 7.56667 6.35833 7.20833 6.075 6.925C5.79167 6.64167 5.43333 6.5 5 6.5C4.56667 6.5 4.20833 6.64167 3.925 6.925C3.64167 7.20833 3.5 7.56667 3.5 8C3.5 8.43333 3.64167 8.79167 3.925 9.075C4.20833 9.35833 4.56667 9.5 5 9.5C5.43333 9.5 5.79167 9.35833 6.075 9.075ZM6.075 13.075C6.35833 12.7917 6.5 12.4333 6.5 12C6.5 11.5667 6.35833 11.2083 6.075 10.925C5.79167 10.6417 5.43333 10.5 5 10.5C4.56667 10.5 4.20833 10.6417 3.925 10.925C3.64167 11.2083 3.5 11.5667 3.5 12C3.5 12.4333 3.64167 12.7917 3.925 13.075C4.20833 13.3583 4.56667 13.5 5 13.5C5.43333 13.5 5.79167 13.3583 6.075 13.075ZM9.7125 16.7125C9.90417 16.5208 10 16.2833 10 16C10 15.7167 9.90417 15.4792 9.7125 15.2875C9.52083 15.0958 9.28333 15 9 15C8.71667 15 8.47917 15.0958 8.2875 15.2875C8.09583 15.4792 8 15.7167 8 16C8 16.2833 8.09583 16.5208 8.2875 16.7125C8.47917 16.9042 8.71667 17 9 17C9.28333 17 9.52083 16.9042 9.7125 16.7125ZM17.3625 16.3625C17.4542 16.2708 17.5 16.15 17.5 16C17.5 15.85 17.4542 15.7292 17.3625 15.6375C17.2708 15.5458 17.15 15.5 17 15.5C16.85 15.5 16.7292 15.5458 16.6375 15.6375C16.5458 15.7292 16.5 15.85 16.5 16C16.5 16.15 16.5458 16.2708 16.6375 16.3625C16.7292 16.4542 16.85 16.5 17 16.5C17.15 16.5 17.2708 16.4542 17.3625 16.3625ZM3 5V3H21V5H3ZM17.3625 8.3625C17.4542 8.27083 17.5 8.15 17.5 8C17.5 7.85 17.4542 7.72917 17.3625 7.6375C17.2708 7.54583 17.15 7.5 17 7.5C16.85 7.5 16.7292 7.54583 16.6375 7.6375C16.5458 7.72917 16.5 7.85 16.5 8C16.5 8.15 16.5458 8.27083 16.6375 8.3625C16.7292 8.45417 16.85 8.5 17 8.5C17.15 8.5 17.2708 8.45417 17.3625 8.3625ZM17.3625 12.3625C17.4542 12.2708 17.5 12.15 17.5 12C17.5 11.85 17.4542 11.7292 17.3625 11.6375C17.2708 11.5458 17.15 11.5 17 11.5C16.85 11.5 16.7292 11.5458 16.6375 11.6375C16.5458 11.7292 16.5 11.85 16.5 12C16.5 12.15 16.5458 12.2708 16.6375 12.3625C16.7292 12.4542 16.85 12.5 17 12.5C17.15 12.5 17.2708 12.4542 17.3625 12.3625ZM13.7125 8.7125C13.9042 8.52083 14 8.28333 14 8C14 7.71667 13.9042 7.47917 13.7125 7.2875C13.5208 7.09583 13.2833 7 13 7C12.7167 7 12.4792 7.09583 12.2875 7.2875C12.0958 7.47917 12 7.71667 12 8C12 8.28333 12.0958 8.52083 12.2875 8.7125C12.4792 8.90417 12.7167 9 13 9C13.2833 9 13.5208 8.90417 13.7125 8.7125ZM13.7125 12.7125C13.9042 12.5208 14 12.2833 14 12C14 11.7167 13.9042 11.4792 13.7125 11.2875C13.5208 11.0958 13.2833 11 13 11C12.7167 11 12.4792 11.0958 12.2875 11.2875C12.0958 11.4792 12 11.7167 12 12C12 12.2833 12.0958 12.5208 12.2875 12.7125C12.4792 12.9042 12.7167 13 13 13C13.2833 13 13.5208 12.9042 13.7125 12.7125ZM13.7125 16.7125C13.9042 16.5208 14 16.2833 14 16C14 15.7167 13.9042 15.4792 13.7125 15.2875C13.5208 15.0958 13.2833 15 13 15C12.7167 15 12.4792 15.0958 12.2875 15.2875C12.0958 15.4792 12 15.7167 12 16C12 16.2833 12.0958 16.5208 12.2875 16.7125C12.4792 16.9042 12.7167 17 13 17C13.2833 17 13.5208 16.9042 13.7125 16.7125Z" fill="#1C1B1F"></path></svg> Gradients</h3><p className="_listElementText_1ptqv_127">Build and animate smooth, multi-stop gradients on fills, strokes, or text.</p></li><li className="_listElement_1ptqv_93" data-sentry-component="IconsListElement" data-sentry-source-file="IconsList.tsx"><h3 className="_listElementTitle_1ptqv_111"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true"><path d="M2.65 14.35C2.55 14.25 2.5 14.1333 2.5 14C2.5 13.8667 2.55 13.75 2.65 13.65C2.75 13.55 2.86667 13.5 3 13.5C3.13333 13.5 3.25 13.55 3.35 13.65C3.45 13.75 3.5 13.8667 3.5 14C3.5 14.1333 3.45 14.25 3.35 14.35C3.25 14.45 3.13333 14.5 3 14.5C2.86667 14.5 2.75 14.45 2.65 14.35ZM2.65 10.35C2.55 10.25 2.5 10.1333 2.5 10C2.5 9.86667 2.55 9.75 2.65 9.65C2.75 9.55 2.86667 9.5 3 9.5C3.13333 9.5 3.25 9.55 3.35 9.65C3.45 9.75 3.5 9.86667 3.5 10C3.5 10.1333 3.45 10.25 3.35 10.35C3.25 10.45 3.13333 10.5 3 10.5C2.86667 10.5 2.75 10.45 2.65 10.35ZM5.2875 18.7125C5.09583 18.5208 5 18.2833 5 18C5 17.7167 5.09583 17.4792 5.2875 17.2875C5.47917 17.0958 5.71667 17 6 17C6.28333 17 6.52083 17.0958 6.7125 17.2875C6.90417 17.4792 7 17.7167 7 18C7 18.2833 6.90417 18.5208 6.7125 18.7125C6.52083 18.9042 6.28333 19 6 19C5.71667 19 5.47917 18.9042 5.2875 18.7125ZM5.2875 14.7125C5.09583 14.5208 5 14.2833 5 14C5 13.7167 5.09583 13.4792 5.2875 13.2875C5.47917 13.0958 5.71667 13 6 13C6.28333 13 6.52083 13.0958 6.7125 13.2875C6.90417 13.4792 7 13.7167 7 14C7 14.2833 6.90417 14.5208 6.7125 14.7125C6.52083 14.9042 6.28333 15 6 15C5.71667 15 5.47917 14.9042 5.2875 14.7125ZM5.2875 10.7125C5.09583 10.5208 5 10.2833 5 10C5 9.71667 5.09583 9.47917 5.2875 9.2875C5.47917 9.09583 5.71667 9 6 9C6.28333 9 6.52083 9.09583 6.7125 9.2875C6.90417 9.47917 7 9.71667 7 10C7 10.2833 6.90417 10.5208 6.7125 10.7125C6.52083 10.9042 6.28333 11 6 11C5.71667 11 5.47917 10.9042 5.2875 10.7125ZM5.2875 6.7125C5.09583 6.52083 5 6.28333 5 6C5 5.71667 5.09583 5.47917 5.2875 5.2875C5.47917 5.09583 5.71667 5 6 5C6.28333 5 6.52083 5.09583 6.7125 5.2875C6.90417 5.47917 7 5.71667 7 6C7 6.28333 6.90417 6.52083 6.7125 6.7125C6.52083 6.90417 6.28333 7 6 7C5.71667 7 5.47917 6.90417 5.2875 6.7125ZM8.9375 15.0625C8.64583 14.7708 8.5 14.4167 8.5 14C8.5 13.5833 8.64583 13.2292 8.9375 12.9375C9.22917 12.6458 9.58333 12.5 10 12.5C10.4167 12.5 10.7708 12.6458 11.0625 12.9375C11.3542 13.2292 11.5 13.5833 11.5 14C11.5 14.4167 11.3542 14.7708 11.0625 15.0625C10.7708 15.3542 10.4167 15.5 10 15.5C9.58333 15.5 9.22917 15.3542 8.9375 15.0625ZM8.9375 11.0625C8.64583 10.7708 8.5 10.4167 8.5 10C8.5 9.58333 8.64583 9.22917 8.9375 8.9375C9.22917 8.64583 9.58333 8.5 10 8.5C10.4167 8.5 10.7708 8.64583 11.0625 8.9375C11.3542 9.22917 11.5 9.58333 11.5 10C11.5 10.4167 11.3542 10.7708 11.0625 11.0625C10.7708 11.3542 10.4167 11.5 10 11.5C9.58333 11.5 9.22917 11.3542 8.9375 11.0625ZM9.2875 18.7125C9.09583 18.5208 9 18.2833 9 18C9 17.7167 9.09583 17.4792 9.2875 17.2875C9.47917 17.0958 9.71667 17 10 17C10.2833 17 10.5208 17.0958 10.7125 17.2875C10.9042 17.4792 11 17.7167 11 18C11 18.2833 10.9042 18.5208 10.7125 18.7125C10.5208 18.9042 10.2833 19 10 19C9.71667 19 9.47917 18.9042 9.2875 18.7125ZM9.2875 6.7125C9.09583 6.52083 9 6.28333 9 6C9 5.71667 9.09583 5.47917 9.2875 5.2875C9.47917 5.09583 9.71667 5 10 5C10.2833 5 10.5208 5.09583 10.7125 5.2875C10.9042 5.47917 11 5.71667 11 6C11 6.28333 10.9042 6.52083 10.7125 6.7125C10.5208 6.90417 10.2833 7 10 7C9.71667 7 9.47917 6.90417 9.2875 6.7125ZM9.65 21.35C9.55 21.25 9.5 21.1333 9.5 21C9.5 20.8667 9.55 20.75 9.65 20.65C9.75 20.55 9.86667 20.5 10 20.5C10.1333 20.5 10.25 20.55 10.35 20.65C10.45 20.75 10.5 20.8667 10.5 21C10.5 21.1333 10.45 21.25 10.35 21.35C10.25 21.45 10.1333 21.5 10 21.5C9.86667 21.5 9.75 21.45 9.65 21.35ZM9.65 3.35C9.55 3.25 9.5 3.13333 9.5 3C9.5 2.86667 9.55 2.75 9.65 2.65C9.75 2.55 9.86667 2.5 10 2.5C10.1333 2.5 10.25 2.55 10.35 2.65C10.45 2.75 10.5 2.86667 10.5 3C10.5 3.13333 10.45 3.25 10.35 3.35C10.25 3.45 10.1333 3.5 10 3.5C9.86667 3.5 9.75 3.45 9.65 3.35ZM12.9375 15.0625C12.6458 14.7708 12.5 14.4167 12.5 14C12.5 13.5833 12.6458 13.2292 12.9375 12.9375C13.2292 12.6458 13.5833 12.5 14 12.5C14.4167 12.5 14.7708 12.6458 15.0625 12.9375C15.3542 13.2292 15.5 13.5833 15.5 14C15.5 14.4167 15.3542 14.7708 15.0625 15.0625C14.7708 15.3542 14.4167 15.5 14 15.5C13.5833 15.5 13.2292 15.3542 12.9375 15.0625ZM12.9375 11.0625C12.6458 10.7708 12.5 10.4167 12.5 10C12.5 9.58333 12.6458 9.22917 12.9375 8.9375C13.2292 8.64583 13.5833 8.5 14 8.5C14.4167 8.5 14.7708 8.64583 15.0625 8.9375C15.3542 9.22917 15.5 9.58333 15.5 10C15.5 10.4167 15.3542 10.7708 15.0625 11.0625C14.7708 11.3542 14.4167 11.5 14 11.5C13.5833 11.5 13.2292 11.3542 12.9375 11.0625ZM13.2875 18.7125C13.0958 18.5208 13 18.2833 13 18C13 17.7167 13.0958 17.4792 13.2875 17.2875C13.4792 17.0958 13.7167 17 14 17C14.2833 17 14.5208 17.0958 14.7125 17.2875C14.9042 17.4792 15 17.7167 15 18C15 18.2833 14.9042 18.5208 14.7125 18.7125C14.5208 18.9042 14.2833 19 14 19C13.7167 19 13.4792 18.9042 13.2875 18.7125ZM13.2875 6.7125C13.0958 6.52083 13 6.28333 13 6C13 5.71667 13.0958 5.47917 13.2875 5.2875C13.4792 5.09583 13.7167 5 14 5C14.2833 5 14.5208 5.09583 14.7125 5.2875C14.9042 5.47917 15 5.71667 15 6C15 6.28333 14.9042 6.52083 14.7125 6.7125C14.5208 6.90417 14.2833 7 14 7C13.7167 7 13.4792 6.90417 13.2875 6.7125ZM13.65 21.35C13.55 21.25 13.5 21.1333 13.5 21C13.5 20.8667 13.55 20.75 13.65 20.65C13.75 20.55 13.8667 20.5 14 20.5C14.1333 20.5 14.25 20.55 14.35 20.65C14.45 20.75 14.5 20.8667 14.5 21C14.5 21.1333 14.45 21.25 14.35 21.35C14.25 21.45 14.1333 21.5 14 21.5C13.8667 21.5 13.75 21.45 13.65 21.35ZM13.65 3.35C13.55 3.25 13.5 3.13333 13.5 3C13.5 2.86667 13.55 2.75 13.65 2.65C13.75 2.55 13.8667 2.5 14 2.5C14.1333 2.5 14.25 2.55 14.35 2.65C14.45 2.75 14.5 2.86667 14.5 3C14.5 3.13333 14.45 3.25 14.35 3.35C14.25 3.45 14.1333 3.5 14 3.5C13.8667 3.5 13.75 3.45 13.65 3.35ZM17.2875 18.7125C17.0958 18.5208 17 18.2833 17 18C17 17.7167 17.0958 17.4792 17.2875 17.2875C17.4792 17.0958 17.7167 17 18 17C18.2833 17 18.5208 17.0958 18.7125 17.2875C18.9042 17.4792 19 17.7167 19 18C19 18.2833 18.9042 18.5208 18.7125 18.7125C18.5208 18.9042 18.2833 19 18 19C17.7167 19 17.4792 18.9042 17.2875 18.7125ZM17.2875 14.7125C17.0958 14.5208 17 14.2833 17 14C17 13.7167 17.0958 13.4792 17.2875 13.2875C17.4792 13.0958 17.7167 13 18 13C18.2833 13 18.5208 13.0958 18.7125 13.2875C18.9042 13.4792 19 13.7167 19 14C19 14.2833 18.9042 14.5208 18.7125 14.7125C18.5208 14.9042 18.2833 15 18 15C17.7167 15 17.4792 14.9042 17.2875 14.7125ZM17.2875 10.7125C17.0958 10.5208 17 10.2833 17 10C17 9.71667 17.0958 9.47917 17.2875 9.2875C17.4792 9.09583 17.7167 9 18 9C18.2833 9 18.5208 9.09583 18.7125 9.2875C18.9042 9.47917 19 9.71667 19 10C19 10.2833 18.9042 10.5208 18.7125 10.7125C18.5208 10.9042 18.2833 11 18 11C17.7167 11 17.4792 10.9042 17.2875 10.7125ZM17.2875 6.7125C17.0958 6.52083 17 6.28333 17 6C17 5.71667 17.0958 5.47917 17.2875 5.2875C17.4792 5.09583 17.7167 5 18 5C18.2833 5 18.5208 5.09583 18.7125 5.2875C18.9042 5.47917 19 5.71667 19 6C19 6.28333 18.9042 6.52083 18.7125 6.7125C18.5208 6.90417 18.2833 7 18 7C17.7167 7 17.4792 6.90417 17.2875 6.7125ZM20.65 14.35C20.55 14.25 20.5 14.1333 20.5 14C20.5 13.8667 20.55 13.75 20.65 13.65C20.75 13.55 20.8667 13.5 21 13.5C21.1333 13.5 21.25 13.55 21.35 13.65C21.45 13.75 21.5 13.8667 21.5 14C21.5 14.1333 21.45 14.25 21.35 14.35C21.25 14.45 21.1333 14.5 21 14.5C20.8667 14.5 20.75 14.45 20.65 14.35ZM20.65 10.35C20.55 10.25 20.5 10.1333 20.5 10C20.5 9.86667 20.55 9.75 20.65 9.65C20.75 9.55 20.8667 9.5 21 9.5C21.1333 9.5 21.25 9.55 21.35 9.65C21.45 9.75 21.5 9.86667 21.5 10C21.5 10.1333 21.45 10.25 21.35 10.35C21.25 10.45 21.1333 10.5 21 10.5C20.8667 10.5 20.75 10.45 20.65 10.35Z" fill="#1C1B1F"></path></svg> Blur</h3><p className="_listElementText_1ptqv_127">Add animated blur to layers, or dial in background blur for instant depth.</p></li><li className="_listElement_1ptqv_93" data-sentry-component="IconsListElement" data-sentry-source-file="IconsList.tsx"><h3 className="_listElementTitle_1ptqv_111"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true"><path d="M6.3375 18.7C4.77917 17.1667 4 15.3 4 13.1C4 12.0167 4.20833 11.0042 4.625 10.0625C5.04167 9.12083 5.61667 8.28333 6.35 7.55L12 2L17.65 7.55C18.3833 8.28333 18.9583 9.12083 19.375 10.0625C19.7917 11.0042 20 12.0167 20 13.1C20 15.3 19.2208 17.1667 17.6625 18.7C16.1042 20.2333 14.2167 21 12 21C9.78333 21 7.89583 20.2333 6.3375 18.7ZM6.05 14H17.9C18.1 12.8 17.9875 11.775 17.5625 10.925C17.1375 10.075 16.7 9.43333 16.25 9L12 4.8L7.75 9C7.3 9.43333 6.85833 10.075 6.425 10.925C5.99167 11.775 5.86667 12.8 6.05 14Z" fill="#1C1B1F"></path></svg> Blend modes</h3><p className="_listElementText_1ptqv_127">Add depth and texture to your animations with blend modes.</p></li><li className="_listElement_1ptqv_93" data-sentry-component="IconsListElement" data-sentry-source-file="IconsList.tsx"><h3 className="_listElementTitle_1ptqv_111"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true"><path d="M10.75 19C11.3833 19 11.9167 18.7833 12.35 18.35C12.7833 17.9167 13 17.3833 13 16.75V13H16V11H12V14.875C11.8167 14.7417 11.6208 14.6458 11.4125 14.5875C11.2042 14.5292 10.9833 14.5 10.75 14.5C10.1167 14.5 9.58333 14.7167 9.15 15.15C8.71667 15.5833 8.5 16.1167 8.5 16.75C8.5 17.3833 8.71667 17.9167 9.15 18.35C9.58333 18.7833 10.1167 19 10.75 19ZM6 22C5.45 22 4.97917 21.8042 4.5875 21.4125C4.19583 21.0208 4 20.55 4 20V4C4 3.45 4.19583 2.97917 4.5875 2.5875C4.97917 2.19583 5.45 2 6 2H14L20 8V20C20 20.55 19.8042 21.0208 19.4125 21.4125C19.0208 21.8042 18.55 22 18 22H6ZM13 9V4H6V20H18V9H13Z" fill="#1C1B1F"></path></svg> Audio and video</h3><p className="_listElementText_1ptqv_127">Easily add audio and video to your animations.</p></li><li className="_listElement_1ptqv_93" data-sentry-component="IconsListElement" data-sentry-source-file="IconsList.tsx"><h3 className="_listElementTitle_1ptqv_111"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation" aria-hidden="true"><path d="M4.65 22C3.75 22 3.08333 21.8167 2.65 21.45C2.21667 21.0833 2 20.5333 2 19.8C2 18.8333 2.40833 18.2167 3.225 17.95C4.04167 17.6833 5.00833 17.55 6.125 17.55H6.65V16.15C6.65 15.5833 6.64167 15.1208 6.625 14.7625C6.60833 14.4042 6.55833 14.1083 6.475 13.875C6.39167 13.6417 6.29583 13.4792 6.1875 13.3875C6.07917 13.2958 5.93333 13.25 5.75 13.25C5.6 13.25 5.4625 13.275 5.3375 13.325C5.2125 13.375 5.10833 13.4417 5.025 13.525C4.95833 13.6083 4.91667 13.6958 4.9 13.7875C4.88333 13.8792 4.89167 13.975 4.925 14.075C5.025 14.2583 5.14167 14.4375 5.275 14.6125C5.40833 14.7875 5.475 14.9917 5.475 15.225C5.475 15.6417 5.32917 15.9958 5.0375 16.2875C4.74583 16.5792 4.39167 16.725 3.975 16.725C3.55833 16.725 3.20417 16.5792 2.9125 16.2875C2.62083 15.9958 2.475 15.6417 2.475 15.225C2.475 14.775 2.575 14.4083 2.775 14.125C2.975 13.8417 3.24583 13.6167 3.5875 13.45C3.92917 13.2833 4.325 13.1667 4.775 13.1C5.225 13.0333 5.70833 13 6.225 13C7.64167 13 8.625 13.2542 9.175 13.7625C9.725 14.2708 10 15.1667 10 16.45V20.125C10 20.4417 10.0375 20.675 10.1125 20.825C10.1875 20.975 10.3167 21.05 10.5 21.05C10.7 21.05 10.8625 20.9 10.9875 20.6C11.1125 20.3 11.1917 19.8333 11.225 19.2H11.5C11.45 20.2333 11.2542 20.9583 10.9125 21.375C10.5708 21.7917 10 22 9.2 22C8.48333 22 7.92083 21.8875 7.5125 21.6625C7.10417 21.4375 6.84167 21.1 6.725 20.65C6.55833 21.1333 6.3125 21.4792 5.9875 21.6875C5.6625 21.8958 5.21667 22 4.65 22ZM13.975 22C13.6417 22 13.3708 21.8625 13.1625 21.5875C12.9542 21.3125 12.9167 21.0167 13.05 20.7L15.6 13.975C15.7167 13.6917 15.9 13.4583 16.15 13.275C16.4 13.0917 16.6833 13 17 13C17.3167 13 17.6 13.0917 17.85 13.275C18.1 13.4583 18.2833 13.6917 18.4 13.975L20.95 20.7C21.0833 21.0167 21.0458 21.3125 20.8375 21.5875C20.6292 21.8625 20.3583 22 20.025 22C19.825 22 19.6417 21.9417 19.475 21.825C19.3083 21.7083 19.1833 21.55 19.1 21.35L18.6 19.9H15.4L14.9 21.35C14.8333 21.5333 14.7167 21.6875 14.55 21.8125C14.3833 21.9375 14.1917 22 13.975 22ZM5.875 21.275C6.09167 21.275 6.275 21.1042 6.425 20.7625C6.575 20.4208 6.65 20.0083 6.65 19.525V17.85C6.21667 17.85 5.9 17.9792 5.7 18.2375C5.5 18.4958 5.4 18.9167 5.4 19.5V19.775C5.4 20.375 5.43333 20.775 5.5 20.975C5.56667 21.175 5.69167 21.275 5.875 21.275ZM16.05 18.15H17.975L17 15.3L16.05 18.15ZM15.125 11.025C14.325 11.025 13.6875 10.7458 13.2125 10.1875C12.7375 9.62917 12.5 8.875 12.5 7.925C12.5 6.19167 13.05 4.77083 14.15 3.6625C15.25 2.55417 16.6583 2 18.375 2C19.075 2 19.6417 2.07917 20.075 2.2375C20.5083 2.39583 20.725 2.6 20.725 2.85C20.725 2.95 20.7083 3.05 20.675 3.15C20.6417 3.25 20.5833 3.34167 20.5 3.425C20.4167 3.54167 20.3125 3.625 20.1875 3.675C20.0625 3.725 19.9333 3.73333 19.8 3.7C19.5667 3.63333 19.3 3.575 19 3.525C18.7 3.475 18.425 3.45 18.175 3.45C16.9917 3.45 16.0417 3.85 15.325 4.65C14.6083 5.45 14.25 6.50833 14.25 7.825C14.25 8.19167 14.3167 8.575 14.45 8.975C14.5833 9.375 14.8833 9.575 15.35 9.575C15.5333 9.575 15.7125 9.53333 15.8875 9.45C16.0625 9.36667 16.2167 9.25 16.35 9.1C16.6333 8.8 16.8958 8.3 17.1375 7.6C17.3792 6.9 17.6 6.05 17.8 5.05C17.8333 4.83333 17.9208 4.67917 18.0625 4.5875C18.2042 4.49583 18.4 4.45 18.65 4.45C18.95 4.45 19.1792 4.52917 19.3375 4.6875C19.4958 4.84583 19.5417 5.04167 19.475 5.275C19.275 5.99167 19.1292 6.61667 19.0375 7.15C18.9458 7.68333 18.9 8.16667 18.9 8.6C18.9 8.93333 18.9458 9.175 19.0375 9.325C19.1292 9.475 19.2667 9.55 19.45 9.55C19.6333 9.55 19.8125 9.48333 19.9875 9.35C20.1625 9.21667 20.4083 8.96667 20.725 8.6C20.7583 8.55 20.8833 8.49167 21.1 8.425C21.2333 8.425 21.3333 8.475 21.4 8.575C21.4667 8.675 21.5 8.81667 21.5 9C21.5 9.46667 21.2333 9.91667 20.7 10.35C20.1667 10.7833 19.6083 11 19.025 11C18.5917 11 18.2208 10.8833 17.9125 10.65C17.6042 10.4167 17.3917 10.0833 17.275 9.65C17.025 10.0833 16.7167 10.4208 16.35 10.6625C15.9833 10.9042 15.575 11.025 15.125 11.025ZM3 11V5.5C3 4.53333 3.34167 3.70833 4.025 3.025C4.70833 2.34167 5.53333 2 6.5 2C7.46667 2 8.29167 2.34167 8.975 3.025C9.65833 3.70833 10 4.53333 10 5.5V11H8V9H5V11H3ZM5 7H8V5.5C8 5.08333 7.85417 4.72917 7.5625 4.4375C7.27083 4.14583 6.91667 4 6.5 4C6.08333 4 5.72917 4.14583 5.4375 4.4375C5.14583 4.72917 5 5.08333 5 5.5V7Z" fill="#1C1B1F"></path></svg> 1,500+ fonts</h3><p className="_listElementText_1ptqv_127">Choose from a library of 1,500+ free fonts, or import custom ones in a click.</p></li></ul></div></div></section>
+      <section className="_collaborationCards_xy87a_1 _hasItems_xy87a_15 _collaborationCards_1pbcf_21">
+        <div className="parallax-container">
+          <header className="_hero_xerso_1 section-centered-header _dark_xerso_35 _titleL_xerso_41 _skipSpacing_xerso_9 _header_xy87a_138">
+            <div>
+              <div className="_container_1vxje_1 container">
+                <div className="_tagWrapper_xerso_319 section-centered-header-tag">
+                  <span className="_pillTag_1hr1d_1 pill-tag m grey">
+                    <div>
+                      <h3>Creative range</h3>
+                    </div>
+                  </span>
+                </div>
+                <h2 className="_title_xerso_41 section-centered-header-title h2">
+                  Supercharge your
+                  <br />
+                  creativity
+                </h2>
+                <div>
+                  <div className="_text_xerso_278 section-centered-header-description">
+                    <h3>
+                      <strong>
+                        Jitter combines powerful animation features with
+                        intuitive controls and natural language
+                      </strong>{" "}
+                      so you can easily deliver work you’re proud of.
+                    </h3>
+                  </div>
+                </div>
+                <div className="_buttonWrapper_xerso_320 section-centered-header-button">
+                  <a
+                    className="_link_wlsqn_1 link button _button_ruopi_1 _black_ruopi_73 _medium_ruopi_156"
+                    aria-disabled="false"
+                    href="/product/"
+                  >
+                    <span className="_inner_ruopi_21 button-inner">
+                      Explore all the features
+                    </span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </header>
+          <div className="_container_1vxje_1 container _container_xy87a_40">
+            <div className="_inner_xy87a_67">
+              <div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250">
+                <div className="_cardHeader_gehau_35">
+                  <div className="_media_nzk6t_1 media">
+                    <div
+                      className="_video_ysj0y_1 video"
+                      style={{ aspectRatio: "410 / 342" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="_cardContent_gehau_90">
+                  <h3 className="_cardTitle_gehau_139">
+                    The complete animation suite
+                  </h3>
+                  <p className="_cardDescription_gehau_168">
+                    Jump into a familiar interface and start creating instantly
+                    — with every effect and preset you can think of just one
+                    click away.
+                  </p>
+                </div>
+              </div>
+              <div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250">
+                <div className="_cardHeader_gehau_35">
+                  <div className="_media_nzk6t_1 media">
+                    <div
+                      className="_video_ysj0y_1 video"
+                      style={{ aspectRatio: "410 / 342" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="_cardContent_gehau_90">
+                  <span className="_tag_gehau_116">new</span>
+                  <h3 className="_cardTitle_gehau_139 _cardTitleHasTag_gehau_152">
+                    <span className="_tag_gehau_116" aria-label="hidden">
+                      new
+                    </span>
+                    Custom AI effects
+                  </h3>
+                  <p className="_cardDescription_gehau_168">
+                    Turn ideas into signature animations with just a prompt.
+                    Build your own tools and effects with Jitter AI, then tweak
+                    and reuse them so everything stays on-brand.
+                  </p>
+                </div>
+              </div>
+              <div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250">
+                <div className="_cardHeader_gehau_35">
+                  <div className="_media_nzk6t_1 media">
+                    <div
+                      className="_imageContainer_28ulh_1 image"
+                      style={{ aspectRatio: "410 / 342" }}
+                    >
+                      <img
+                        loading="lazy"
+                        sizes="100vw"
+                        className="_image_28ulh_1 _loaded_28ulh_21"
+                        src="/aw-cms/images/features/features-3.jpg"
+                        alt="Create infinite variations with AI"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="_cardContent_gehau_90">
+                  <h3 className="_cardTitle_gehau_139">
+                    Create infinite variations with AI
+                  </h3>
+                  <p className="_cardDescription_gehau_168">
+                    Explore infinite variations of your animated design in one
+                    click with AI, from fresh layouts to new motion ideas, all
+                    directly on your infinite canvas.
+                  </p>
+                </div>
+              </div>
+              <div className="_card_gehau_1 collaboration-card _card_xy87a_93 _hasMedia_gehau_35 _neutral_gehau_250">
+                <div className="_cardHeader_gehau_35">
+                  <div className="_media_nzk6t_1 media">
+                    <div
+                      className="_video_ysj0y_1 video"
+                      style={{ aspectRatio: "410 / 342" }}
+                    ></div>
+                  </div>
+                </div>
+                <div className="_cardContent_gehau_90">
+                  <span className="_tag_gehau_116">new</span>
+                  <h3 className="_cardTitle_gehau_139 _cardTitleHasTag_gehau_152">
+                    <span className="_tag_gehau_116" aria-label="hidden">
+                      new
+                    </span>
+                    Image → Video
+                  </h3>
+                  <p className="_cardDescription_gehau_168">
+                    Turn any image into a video with AI to add depth to static
+                    assets and instantly make your scenes feel more alive with
+                    subtle movement.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <header className="_detailsHeader_xy87a_148">
+            <div className="_container_1vxje_1 container _detailsHeaderContainer_xy87a_162">
+              <div className="_detailsHeaderCopy_xy87a_198">
+                <h2 className="_detailsHeaderTitle_xy87a_210">
+                  Details worth
+                  <br />
+                  obsessing over
+                </h2>
+              </div>
+              <div className="_detailsHeaderButton_xy87a_220">
+                <a
+                  className="_link_wlsqn_1 link button _button_ruopi_1 _black_ruopi_73 _small_ruopi_150"
+                  aria-disabled="false"
+                  href="/product/"
+                >
+                  <span className="_inner_ruopi_21 button-inner">
+                    Explore all features
+                  </span>
+                </a>
+              </div>
+            </div>
+          </header>
+          <div className="_container_1vxje_1 container _container_1ptqv_1 _detailsCards_xy87a_109 _detailsCardsWithHeader_xy87a_123">
+            <ul className="_list_1ptqv_68">
+              <li className="_listElement_1ptqv_93">
+                <h3 className="_listElementTitle_1ptqv_111">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    role="presentation"
+                    aria-hidden="true"
+                  >
+                    <path
+                      fill="currentColor"
+                      fillRule="evenodd"
+                      d="M12.0109 3.90709 8.80548 9.00078h6.37832l-3.1729-5.09369Zm-.0602-2.26537c.2927-.01051.5831.05478.8431.18954.2601.13476.4809.33441.6411.5796l.0116.0182 3.6914 5.92604c.1665.24875.2645.53724.2838.83634.0199.30948-.0451.61851-.1882.89366-.1431.2751-.3587.5059-.6235.6673-.2648.1614-.5687.2473-.8788.2484H8.321c-.30188.0106-.60134-.0595-.86745-.2033-.27586-.149-.50513-.3714-.66247-.6426-.15734-.27117-.23662-.5806-.22906-.89404.00749-.31096.10016-.61386.26784-.87574L10.5419 2.4863c.1414-.2433.3411-.44784.5814-.59508.2497-.15305.5347-.239.8274-.2495ZM2 15c0-1.1046.89543-2 2-2h5c1.1046 0 2 .8954 2 2v5c0 1.1046-.8954 2-2 2H4c-1.10457 0-2-.8954-2-2v-5Zm7 0H4v5h5v-5Zm8.5 0c-1.3807 0-2.5 1.1193-2.5 2.5s1.1193 2.5 2.5 2.5 2.5-1.1193 2.5-2.5-1.1193-2.5-2.5-2.5ZM13 17.5c0-2.4853 2.0147-4.5 4.5-4.5s4.5 2.0147 4.5 4.5-2.0147 4.5-4.5 4.5-4.5-2.0147-4.5-4.5Z"
+                      clipRule="evenodd"
+                    ></path>
+                  </svg>{" "}
+                  Pen tool and morphing
+                </h3>
+                <p className="_listElementText_1ptqv_127">
+                  Animate along curved paths and morph custom vector shapes.
+                </p>
+              </li>
+              <li className="_listElement_1ptqv_93">
+                <h3 className="_listElementTitle_1ptqv_111">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="presentation"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M6.075 17.075C6.35833 16.7917 6.5 16.4333 6.5 16C6.5 15.5667 6.35833 15.2083 6.075 14.925C5.79167 14.6417 5.43333 14.5 5 14.5C4.56667 14.5 4.20833 14.6417 3.925 14.925C3.64167 15.2083 3.5 15.5667 3.5 16C3.5 16.4333 3.64167 16.7917 3.925 17.075C4.20833 17.3583 4.56667 17.5 5 17.5C5.43333 17.5 5.79167 17.3583 6.075 17.075ZM9.7125 12.7125C9.90417 12.5208 10 12.2833 10 12C10 11.7167 9.90417 11.4792 9.7125 11.2875C9.52083 11.0958 9.28333 11 9 11C8.71667 11 8.47917 11.0958 8.2875 11.2875C8.09583 11.4792 8 11.7167 8 12C8 12.2833 8.09583 12.5208 8.2875 12.7125C8.47917 12.9042 8.71667 13 9 13C9.28333 13 9.52083 12.9042 9.7125 12.7125ZM9.7125 8.7125C9.90417 8.52083 10 8.28333 10 8C10 7.71667 9.90417 7.47917 9.7125 7.2875C9.52083 7.09583 9.28333 7 9 7C8.71667 7 8.47917 7.09583 8.2875 7.2875C8.09583 7.47917 8 7.71667 8 8C8 8.28333 8.09583 8.52083 8.2875 8.7125C8.47917 8.90417 8.71667 9 9 9C9.28333 9 9.52083 8.90417 9.7125 8.7125ZM3 21V19H21V21H3ZM6.075 9.075C6.35833 8.79167 6.5 8.43333 6.5 8C6.5 7.56667 6.35833 7.20833 6.075 6.925C5.79167 6.64167 5.43333 6.5 5 6.5C4.56667 6.5 4.20833 6.64167 3.925 6.925C3.64167 7.20833 3.5 7.56667 3.5 8C3.5 8.43333 3.64167 8.79167 3.925 9.075C4.20833 9.35833 4.56667 9.5 5 9.5C5.43333 9.5 5.79167 9.35833 6.075 9.075ZM6.075 13.075C6.35833 12.7917 6.5 12.4333 6.5 12C6.5 11.5667 6.35833 11.2083 6.075 10.925C5.79167 10.6417 5.43333 10.5 5 10.5C4.56667 10.5 4.20833 10.6417 3.925 10.925C3.64167 11.2083 3.5 11.5667 3.5 12C3.5 12.4333 3.64167 12.7917 3.925 13.075C4.20833 13.3583 4.56667 13.5 5 13.5C5.43333 13.5 5.79167 13.3583 6.075 13.075ZM9.7125 16.7125C9.90417 16.5208 10 16.2833 10 16C10 15.7167 9.90417 15.4792 9.7125 15.2875C9.52083 15.0958 9.28333 15 9 15C8.71667 15 8.47917 15.0958 8.2875 15.2875C8.09583 15.4792 8 15.7167 8 16C8 16.2833 8.09583 16.5208 8.2875 16.7125C8.47917 16.9042 8.71667 17 9 17C9.28333 17 9.52083 16.9042 9.7125 16.7125ZM17.3625 16.3625C17.4542 16.2708 17.5 16.15 17.5 16C17.5 15.85 17.4542 15.7292 17.3625 15.6375C17.2708 15.5458 17.15 15.5 17 15.5C16.85 15.5 16.7292 15.5458 16.6375 15.6375C16.5458 15.7292 16.5 15.85 16.5 16C16.5 16.15 16.5458 16.2708 16.6375 16.3625C16.7292 16.4542 16.85 16.5 17 16.5C17.15 16.5 17.2708 16.4542 17.3625 16.3625ZM3 5V3H21V5H3ZM17.3625 8.3625C17.4542 8.27083 17.5 8.15 17.5 8C17.5 7.85 17.4542 7.72917 17.3625 7.6375C17.2708 7.54583 17.15 7.5 17 7.5C16.85 7.5 16.7292 7.54583 16.6375 7.6375C16.5458 7.72917 16.5 7.85 16.5 8C16.5 8.15 16.5458 8.27083 16.6375 8.3625C16.7292 8.45417 16.85 8.5 17 8.5C17.15 8.5 17.2708 8.45417 17.3625 8.3625ZM17.3625 12.3625C17.4542 12.2708 17.5 12.15 17.5 12C17.5 11.85 17.4542 11.7292 17.3625 11.6375C17.2708 11.5458 17.15 11.5 17 11.5C16.85 11.5 16.7292 11.5458 16.6375 11.6375C16.5458 11.7292 16.5 11.85 16.5 12C16.5 12.15 16.5458 12.2708 16.6375 12.3625C16.7292 12.4542 16.85 12.5 17 12.5C17.15 12.5 17.2708 12.4542 17.3625 12.3625ZM13.7125 8.7125C13.9042 8.52083 14 8.28333 14 8C14 7.71667 13.9042 7.47917 13.7125 7.2875C13.5208 7.09583 13.2833 7 13 7C12.7167 7 12.4792 7.09583 12.2875 7.2875C12.0958 7.47917 12 7.71667 12 8C12 8.28333 12.0958 8.52083 12.2875 8.7125C12.4792 8.90417 12.7167 9 13 9C13.2833 9 13.5208 8.90417 13.7125 8.7125ZM13.7125 12.7125C13.9042 12.5208 14 12.2833 14 12C14 11.7167 13.9042 11.4792 13.7125 11.2875C13.5208 11.0958 13.2833 11 13 11C12.7167 11 12.4792 11.0958 12.2875 11.2875C12.0958 11.4792 12 11.7167 12 12C12 12.2833 12.0958 12.5208 12.2875 12.7125C12.4792 12.9042 12.7167 13 13 13C13.2833 13 13.5208 12.9042 13.7125 12.7125ZM13.7125 16.7125C13.9042 16.5208 14 16.2833 14 16C14 15.7167 13.9042 15.4792 13.7125 15.2875C13.5208 15.0958 13.2833 15 13 15C12.7167 15 12.4792 15.0958 12.2875 15.2875C12.0958 15.4792 12 15.7167 12 16C12 16.2833 12.0958 16.5208 12.2875 16.7125C12.4792 16.9042 12.7167 17 13 17C13.2833 17 13.5208 16.9042 13.7125 16.7125Z"
+                      fill="#1C1B1F"
+                    ></path>
+                  </svg>{" "}
+                  Gradients
+                </h3>
+                <p className="_listElementText_1ptqv_127">
+                  Build and animate smooth, multi-stop gradients on fills,
+                  strokes, or text.
+                </p>
+              </li>
+              <li className="_listElement_1ptqv_93">
+                <h3 className="_listElementTitle_1ptqv_111">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="presentation"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M2.65 14.35C2.55 14.25 2.5 14.1333 2.5 14C2.5 13.8667 2.55 13.75 2.65 13.65C2.75 13.55 2.86667 13.5 3 13.5C3.13333 13.5 3.25 13.55 3.35 13.65C3.45 13.75 3.5 13.8667 3.5 14C3.5 14.1333 3.45 14.25 3.35 14.35C3.25 14.45 3.13333 14.5 3 14.5C2.86667 14.5 2.75 14.45 2.65 14.35ZM2.65 10.35C2.55 10.25 2.5 10.1333 2.5 10C2.5 9.86667 2.55 9.75 2.65 9.65C2.75 9.55 2.86667 9.5 3 9.5C3.13333 9.5 3.25 9.55 3.35 9.65C3.45 9.75 3.5 9.86667 3.5 10C3.5 10.1333 3.45 10.25 3.35 10.35C3.25 10.45 3.13333 10.5 3 10.5C2.86667 10.5 2.75 10.45 2.65 10.35ZM5.2875 18.7125C5.09583 18.5208 5 18.2833 5 18C5 17.7167 5.09583 17.4792 5.2875 17.2875C5.47917 17.0958 5.71667 17 6 17C6.28333 17 6.52083 17.0958 6.7125 17.2875C6.90417 17.4792 7 17.7167 7 18C7 18.2833 6.90417 18.5208 6.7125 18.7125C6.52083 18.9042 6.28333 19 6 19C5.71667 19 5.47917 18.9042 5.2875 18.7125ZM5.2875 14.7125C5.09583 14.5208 5 14.2833 5 14C5 13.7167 5.09583 13.4792 5.2875 13.2875C5.47917 13.0958 5.71667 13 6 13C6.28333 13 6.52083 13.0958 6.7125 13.2875C6.90417 13.4792 7 13.7167 7 14C7 14.2833 6.90417 14.5208 6.7125 14.7125C6.52083 14.9042 6.28333 15 6 15C5.71667 15 5.47917 14.9042 5.2875 14.7125ZM5.2875 10.7125C5.09583 10.5208 5 10.2833 5 10C5 9.71667 5.09583 9.47917 5.2875 9.2875C5.47917 9.09583 5.71667 9 6 9C6.28333 9 6.52083 9.09583 6.7125 9.2875C6.90417 9.47917 7 9.71667 7 10C7 10.2833 6.90417 10.5208 6.7125 10.7125C6.52083 10.9042 6.28333 11 6 11C5.71667 11 5.47917 10.9042 5.2875 10.7125ZM5.2875 6.7125C5.09583 6.52083 5 6.28333 5 6C5 5.71667 5.09583 5.47917 5.2875 5.2875C5.47917 5.09583 5.71667 5 6 5C6.28333 5 6.52083 5.09583 6.7125 5.2875C6.90417 5.47917 7 5.71667 7 6C7 6.28333 6.90417 6.52083 6.7125 6.7125C6.52083 6.90417 6.28333 7 6 7C5.71667 7 5.47917 6.90417 5.2875 6.7125ZM8.9375 15.0625C8.64583 14.7708 8.5 14.4167 8.5 14C8.5 13.5833 8.64583 13.2292 8.9375 12.9375C9.22917 12.6458 9.58333 12.5 10 12.5C10.4167 12.5 10.7708 12.6458 11.0625 12.9375C11.3542 13.2292 11.5 13.5833 11.5 14C11.5 14.4167 11.3542 14.7708 11.0625 15.0625C10.7708 15.3542 10.4167 15.5 10 15.5C9.58333 15.5 9.22917 15.3542 8.9375 15.0625ZM8.9375 11.0625C8.64583 10.7708 8.5 10.4167 8.5 10C8.5 9.58333 8.64583 9.22917 8.9375 8.9375C9.22917 8.64583 9.58333 8.5 10 8.5C10.4167 8.5 10.7708 8.64583 11.0625 8.9375C11.3542 9.22917 11.5 9.58333 11.5 10C11.5 10.4167 11.3542 10.7708 11.0625 11.0625C10.7708 11.3542 10.4167 11.5 10 11.5C9.58333 11.5 9.22917 11.3542 8.9375 11.0625ZM9.2875 18.7125C9.09583 18.5208 9 18.2833 9 18C9 17.7167 9.09583 17.4792 9.2875 17.2875C9.47917 17.0958 9.71667 17 10 17C10.2833 17 10.5208 17.0958 10.7125 17.2875C10.9042 17.4792 11 17.7167 11 18C11 18.2833 10.9042 18.5208 10.7125 18.7125C10.5208 18.9042 10.2833 19 10 19C9.71667 19 9.47917 18.9042 9.2875 18.7125ZM9.2875 6.7125C9.09583 6.52083 9 6.28333 9 6C9 5.71667 9.09583 5.47917 9.2875 5.2875C9.47917 5.09583 9.71667 5 10 5C10.2833 5 10.5208 5.09583 10.7125 5.2875C10.9042 5.47917 11 5.71667 11 6C11 6.28333 10.9042 6.52083 10.7125 6.7125C10.5208 6.90417 10.2833 7 10 7C9.71667 7 9.47917 6.90417 9.2875 6.7125ZM9.65 21.35C9.55 21.25 9.5 21.1333 9.5 21C9.5 20.8667 9.55 20.75 9.65 20.65C9.75 20.55 9.86667 20.5 10 20.5C10.1333 20.5 10.25 20.55 10.35 20.65C10.45 20.75 10.5 20.8667 10.5 21C10.5 21.1333 10.45 21.25 10.35 21.35C10.25 21.45 10.1333 21.5 10 21.5C9.86667 21.5 9.75 21.45 9.65 21.35ZM9.65 3.35C9.55 3.25 9.5 3.13333 9.5 3C9.5 2.86667 9.55 2.75 9.65 2.65C9.75 2.55 9.86667 2.5 10 2.5C10.1333 2.5 10.25 2.55 10.35 2.65C10.45 2.75 10.5 2.86667 10.5 3C10.5 3.13333 10.45 3.25 10.35 3.35C10.25 3.45 10.1333 3.5 10 3.5C9.86667 3.5 9.75 3.45 9.65 3.35ZM12.9375 15.0625C12.6458 14.7708 12.5 14.4167 12.5 14C12.5 13.5833 12.6458 13.2292 12.9375 12.9375C13.2292 12.6458 13.5833 12.5 14 12.5C14.4167 12.5 14.7708 12.6458 15.0625 12.9375C15.3542 13.2292 15.5 13.5833 15.5 14C15.5 14.4167 15.3542 14.7708 15.0625 15.0625C14.7708 15.3542 14.4167 15.5 14 15.5C13.5833 15.5 13.2292 15.3542 12.9375 15.0625ZM12.9375 11.0625C12.6458 10.7708 12.5 10.4167 12.5 10C12.5 9.58333 12.6458 9.22917 12.9375 8.9375C13.2292 8.64583 13.5833 8.5 14 8.5C14.4167 8.5 14.7708 8.64583 15.0625 8.9375C15.3542 9.22917 15.5 9.58333 15.5 10C15.5 10.4167 15.3542 10.7708 15.0625 11.0625C14.7708 11.3542 14.4167 11.5 14 11.5C13.5833 11.5 13.2292 11.3542 12.9375 11.0625ZM13.2875 18.7125C13.0958 18.5208 13 18.2833 13 18C13 17.7167 13.0958 17.4792 13.2875 17.2875C13.4792 17.0958 13.7167 17 14 17C14.2833 17 14.5208 17.0958 14.7125 17.2875C14.9042 17.4792 15 17.7167 15 18C15 18.2833 14.9042 18.5208 14.7125 18.7125C14.5208 18.9042 14.2833 19 14 19C13.7167 19 13.4792 18.9042 13.2875 18.7125ZM13.2875 6.7125C13.0958 6.52083 13 6.28333 13 6C13 5.71667 13.0958 5.47917 13.2875 5.2875C13.4792 5.09583 13.7167 5 14 5C14.2833 5 14.5208 5.09583 14.7125 5.2875C14.9042 5.47917 15 5.71667 15 6C15 6.28333 14.9042 6.52083 14.7125 6.7125C14.5208 6.90417 14.2833 7 14 7C13.7167 7 13.4792 6.90417 13.2875 6.7125ZM13.65 21.35C13.55 21.25 13.5 21.1333 13.5 21C13.5 20.8667 13.55 20.75 13.65 20.65C13.75 20.55 13.8667 20.5 14 20.5C14.1333 20.5 14.25 20.55 14.35 20.65C14.45 20.75 14.5 20.8667 14.5 21C14.5 21.1333 14.45 21.25 14.35 21.35C14.25 21.45 14.1333 21.5 14 21.5C13.8667 21.5 13.75 21.45 13.65 21.35ZM13.65 3.35C13.55 3.25 13.5 3.13333 13.5 3C13.5 2.86667 13.55 2.75 13.65 2.65C13.75 2.55 13.8667 2.5 14 2.5C14.1333 2.5 14.25 2.55 14.35 2.65C14.45 2.75 14.5 2.86667 14.5 3C14.5 3.13333 14.45 3.25 14.35 3.35C14.25 3.45 14.1333 3.5 14 3.5C13.8667 3.5 13.75 3.45 13.65 3.35ZM17.2875 18.7125C17.0958 18.5208 17 18.2833 17 18C17 17.7167 17.0958 17.4792 17.2875 17.2875C17.4792 17.0958 17.7167 17 18 17C18.2833 17 18.5208 17.0958 18.7125 17.2875C18.9042 17.4792 19 17.7167 19 18C19 18.2833 18.9042 18.5208 18.7125 18.7125C18.5208 18.9042 18.2833 19 18 19C17.7167 19 17.4792 18.9042 17.2875 18.7125ZM17.2875 14.7125C17.0958 14.5208 17 14.2833 17 14C17 13.7167 17.0958 13.4792 17.2875 13.2875C17.4792 13.0958 17.7167 13 18 13C18.2833 13 18.5208 13.0958 18.7125 13.2875C18.9042 13.4792 19 13.7167 19 14C19 14.2833 18.9042 14.5208 18.7125 14.7125C18.5208 14.9042 18.2833 15 18 15C17.7167 15 17.4792 14.9042 17.2875 14.7125ZM17.2875 10.7125C17.0958 10.5208 17 10.2833 17 10C17 9.71667 17.0958 9.47917 17.2875 9.2875C17.4792 9.09583 17.7167 9 18 9C18.2833 9 18.5208 9.09583 18.7125 9.2875C18.9042 9.47917 19 9.71667 19 10C19 10.2833 18.9042 10.5208 18.7125 10.7125C18.5208 10.9042 18.2833 11 18 11C17.7167 11 17.4792 10.9042 17.2875 10.7125ZM17.2875 6.7125C17.0958 6.52083 17 6.28333 17 6C17 5.71667 17.0958 5.47917 17.2875 5.2875C17.4792 5.09583 17.7167 5 18 5C18.2833 5 18.5208 5.09583 18.7125 5.2875C18.9042 5.47917 19 5.71667 19 6C19 6.28333 18.9042 6.52083 18.7125 6.7125C18.5208 6.90417 18.2833 7 18 7C17.7167 7 17.4792 6.90417 17.2875 6.7125ZM20.65 14.35C20.55 14.25 20.5 14.1333 20.5 14C20.5 13.8667 20.55 13.75 20.65 13.65C20.75 13.55 20.8667 13.5 21 13.5C21.1333 13.5 21.25 13.55 21.35 13.65C21.45 13.75 21.5 13.8667 21.5 14C21.5 14.1333 21.45 14.25 21.35 14.35C21.25 14.45 21.1333 14.5 21 14.5C20.8667 14.5 20.75 14.45 20.65 14.35ZM20.65 10.35C20.55 10.25 20.5 10.1333 20.5 10C20.5 9.86667 20.55 9.75 20.65 9.65C20.75 9.55 20.8667 9.5 21 9.5C21.1333 9.5 21.25 9.55 21.35 9.65C21.45 9.75 21.5 9.86667 21.5 10C21.5 10.1333 21.45 10.25 21.35 10.35C21.25 10.45 21.1333 10.5 21 10.5C20.8667 10.5 20.75 10.45 20.65 10.35Z"
+                      fill="#1C1B1F"
+                    ></path>
+                  </svg>{" "}
+                  Blur
+                </h3>
+                <p className="_listElementText_1ptqv_127">
+                  Add animated blur to layers, or dial in background blur for
+                  instant depth.
+                </p>
+              </li>
+              <li className="_listElement_1ptqv_93">
+                <h3 className="_listElementTitle_1ptqv_111">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="presentation"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M6.3375 18.7C4.77917 17.1667 4 15.3 4 13.1C4 12.0167 4.20833 11.0042 4.625 10.0625C5.04167 9.12083 5.61667 8.28333 6.35 7.55L12 2L17.65 7.55C18.3833 8.28333 18.9583 9.12083 19.375 10.0625C19.7917 11.0042 20 12.0167 20 13.1C20 15.3 19.2208 17.1667 17.6625 18.7C16.1042 20.2333 14.2167 21 12 21C9.78333 21 7.89583 20.2333 6.3375 18.7ZM6.05 14H17.9C18.1 12.8 17.9875 11.775 17.5625 10.925C17.1375 10.075 16.7 9.43333 16.25 9L12 4.8L7.75 9C7.3 9.43333 6.85833 10.075 6.425 10.925C5.99167 11.775 5.86667 12.8 6.05 14Z"
+                      fill="#1C1B1F"
+                    ></path>
+                  </svg>{" "}
+                  Blend modes
+                </h3>
+                <p className="_listElementText_1ptqv_127">
+                  Add depth and texture to your animations with blend modes.
+                </p>
+              </li>
+              <li className="_listElement_1ptqv_93">
+                <h3 className="_listElementTitle_1ptqv_111">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="presentation"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M10.75 19C11.3833 19 11.9167 18.7833 12.35 18.35C12.7833 17.9167 13 17.3833 13 16.75V13H16V11H12V14.875C11.8167 14.7417 11.6208 14.6458 11.4125 14.5875C11.2042 14.5292 10.9833 14.5 10.75 14.5C10.1167 14.5 9.58333 14.7167 9.15 15.15C8.71667 15.5833 8.5 16.1167 8.5 16.75C8.5 17.3833 8.71667 17.9167 9.15 18.35C9.58333 18.7833 10.1167 19 10.75 19ZM6 22C5.45 22 4.97917 21.8042 4.5875 21.4125C4.19583 21.0208 4 20.55 4 20V4C4 3.45 4.19583 2.97917 4.5875 2.5875C4.97917 2.19583 5.45 2 6 2H14L20 8V20C20 20.55 19.8042 21.0208 19.4125 21.4125C19.0208 21.8042 18.55 22 18 22H6ZM13 9V4H6V20H18V9H13Z"
+                      fill="#1C1B1F"
+                    ></path>
+                  </svg>{" "}
+                  Audio and video
+                </h3>
+                <p className="_listElementText_1ptqv_127">
+                  Easily add audio and video to your animations.
+                </p>
+              </li>
+              <li className="_listElement_1ptqv_93">
+                <h3 className="_listElementTitle_1ptqv_111">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                    role="presentation"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M4.65 22C3.75 22 3.08333 21.8167 2.65 21.45C2.21667 21.0833 2 20.5333 2 19.8C2 18.8333 2.40833 18.2167 3.225 17.95C4.04167 17.6833 5.00833 17.55 6.125 17.55H6.65V16.15C6.65 15.5833 6.64167 15.1208 6.625 14.7625C6.60833 14.4042 6.55833 14.1083 6.475 13.875C6.39167 13.6417 6.29583 13.4792 6.1875 13.3875C6.07917 13.2958 5.93333 13.25 5.75 13.25C5.6 13.25 5.4625 13.275 5.3375 13.325C5.2125 13.375 5.10833 13.4417 5.025 13.525C4.95833 13.6083 4.91667 13.6958 4.9 13.7875C4.88333 13.8792 4.89167 13.975 4.925 14.075C5.025 14.2583 5.14167 14.4375 5.275 14.6125C5.40833 14.7875 5.475 14.9917 5.475 15.225C5.475 15.6417 5.32917 15.9958 5.0375 16.2875C4.74583 16.5792 4.39167 16.725 3.975 16.725C3.55833 16.725 3.20417 16.5792 2.9125 16.2875C2.62083 15.9958 2.475 15.6417 2.475 15.225C2.475 14.775 2.575 14.4083 2.775 14.125C2.975 13.8417 3.24583 13.6167 3.5875 13.45C3.92917 13.2833 4.325 13.1667 4.775 13.1C5.225 13.0333 5.70833 13 6.225 13C7.64167 13 8.625 13.2542 9.175 13.7625C9.725 14.2708 10 15.1667 10 16.45V20.125C10 20.4417 10.0375 20.675 10.1125 20.825C10.1875 20.975 10.3167 21.05 10.5 21.05C10.7 21.05 10.8625 20.9 10.9875 20.6C11.1125 20.3 11.1917 19.8333 11.225 19.2H11.5C11.45 20.2333 11.2542 20.9583 10.9125 21.375C10.5708 21.7917 10 22 9.2 22C8.48333 22 7.92083 21.8875 7.5125 21.6625C7.10417 21.4375 6.84167 21.1 6.725 20.65C6.55833 21.1333 6.3125 21.4792 5.9875 21.6875C5.6625 21.8958 5.21667 22 4.65 22ZM13.975 22C13.6417 22 13.3708 21.8625 13.1625 21.5875C12.9542 21.3125 12.9167 21.0167 13.05 20.7L15.6 13.975C15.7167 13.6917 15.9 13.4583 16.15 13.275C16.4 13.0917 16.6833 13 17 13C17.3167 13 17.6 13.0917 17.85 13.275C18.1 13.4583 18.2833 13.6917 18.4 13.975L20.95 20.7C21.0833 21.0167 21.0458 21.3125 20.8375 21.5875C20.6292 21.8625 20.3583 22 20.025 22C19.825 22 19.6417 21.9417 19.475 21.825C19.3083 21.7083 19.1833 21.55 19.1 21.35L18.6 19.9H15.4L14.9 21.35C14.8333 21.5333 14.7167 21.6875 14.55 21.8125C14.3833 21.9375 14.1917 22 13.975 22ZM5.875 21.275C6.09167 21.275 6.275 21.1042 6.425 20.7625C6.575 20.4208 6.65 20.0083 6.65 19.525V17.85C6.21667 17.85 5.9 17.9792 5.7 18.2375C5.5 18.4958 5.4 18.9167 5.4 19.5V19.775C5.4 20.375 5.43333 20.775 5.5 20.975C5.56667 21.175 5.69167 21.275 5.875 21.275ZM16.05 18.15H17.975L17 15.3L16.05 18.15ZM15.125 11.025C14.325 11.025 13.6875 10.7458 13.2125 10.1875C12.7375 9.62917 12.5 8.875 12.5 7.925C12.5 6.19167 13.05 4.77083 14.15 3.6625C15.25 2.55417 16.6583 2 18.375 2C19.075 2 19.6417 2.07917 20.075 2.2375C20.5083 2.39583 20.725 2.6 20.725 2.85C20.725 2.95 20.7083 3.05 20.675 3.15C20.6417 3.25 20.5833 3.34167 20.5 3.425C20.4167 3.54167 20.3125 3.625 20.1875 3.675C20.0625 3.725 19.9333 3.73333 19.8 3.7C19.5667 3.63333 19.3 3.575 19 3.525C18.7 3.475 18.425 3.45 18.175 3.45C16.9917 3.45 16.0417 3.85 15.325 4.65C14.6083 5.45 14.25 6.50833 14.25 7.825C14.25 8.19167 14.3167 8.575 14.45 8.975C14.5833 9.375 14.8833 9.575 15.35 9.575C15.5333 9.575 15.7125 9.53333 15.8875 9.45C16.0625 9.36667 16.2167 9.25 16.35 9.1C16.6333 8.8 16.8958 8.3 17.1375 7.6C17.3792 6.9 17.6 6.05 17.8 5.05C17.8333 4.83333 17.9208 4.67917 18.0625 4.5875C18.2042 4.49583 18.4 4.45 18.65 4.45C18.95 4.45 19.1792 4.52917 19.3375 4.6875C19.4958 4.84583 19.5417 5.04167 19.475 5.275C19.275 5.99167 19.1292 6.61667 19.0375 7.15C18.9458 7.68333 18.9 8.16667 18.9 8.6C18.9 8.93333 18.9458 9.175 19.0375 9.325C19.1292 9.475 19.2667 9.55 19.45 9.55C19.6333 9.55 19.8125 9.48333 19.9875 9.35C20.1625 9.21667 20.4083 8.96667 20.725 8.6C20.7583 8.55 20.8833 8.49167 21.1 8.425C21.2333 8.425 21.3333 8.475 21.4 8.575C21.4667 8.675 21.5 8.81667 21.5 9C21.5 9.46667 21.2333 9.91667 20.7 10.35C20.1667 10.7833 19.6083 11 19.025 11C18.5917 11 18.2208 10.8833 17.9125 10.65C17.6042 10.4167 17.3917 10.0833 17.275 9.65C17.025 10.0833 16.7167 10.4208 16.35 10.6625C15.9833 10.9042 15.575 11.025 15.125 11.025ZM3 11V5.5C3 4.53333 3.34167 3.70833 4.025 3.025C4.70833 2.34167 5.53333 2 6.5 2C7.46667 2 8.29167 2.34167 8.975 3.025C9.65833 3.70833 10 4.53333 10 5.5V11H8V9H5V11H3ZM5 7H8V5.5C8 5.08333 7.85417 4.72917 7.5625 4.4375C7.27083 4.14583 6.91667 4 6.5 4C6.08333 4 5.72917 4.14583 5.4375 4.4375C5.14583 4.72917 5 5.08333 5 5.5V7Z"
+                      fill="#1C1B1F"
+                    ></path>
+                  </svg>{" "}
+                  1,500+ fonts
+                </h3>
+                <p className="_listElementText_1ptqv_127">
+                  Choose from a library of 1,500+ free fonts, or import custom
+                  ones in a click.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
