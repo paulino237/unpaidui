@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page-wrapper-13 {
+  opacity: 1;
+  visibility: visible;
+}
+
+.highlight-text {
+  display: inline-block;
+  line-height: 0.95em;
+  height: 0.95em;
+  background-image: linear-gradient(120deg, #ffb906 0%, #ffb906 10%);
+  background-repeat: no-repeat;
+  background-size: 0% 100%;
+  transition: background-size 0.3s;
+}
+
+.brand [data-primary-button] {
+  overflow: hidden;
+  position: relative;
+}
+
+[carousel="wrap"] {
+  opacity: 0;
+}
+
+.unclickable {
+  pointer-events: none;
+}

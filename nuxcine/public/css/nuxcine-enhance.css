@@ -1,0 +1,305 @@
+/* =====================================================================
+   NuxCine — enhancement layer
+   Loaded AFTER the Webflow CSS. Adds polish the export lacks without
+   touching the generated styles or the visual brand.
+   Brand: ink #0a0a0a · paper #ffffff · accent (yellow) #ffb906
+   ===================================================================== */
+
+:root {
+  --nx-accent: #ffb906;
+  --nx-accent-600: #e0a400;
+  --nx-ink: #0a0a0a;
+  --nx-paper: #ffffff;
+  --nx-ring: 0 0 0 3px rgba(255, 185, 6, .45);
+}
+
+/* ---- Keyboard accessibility: visible focus (Webflow strips it) ------ */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible,
+.w-inline-block:focus-visible {
+  outline: 2px solid var(--nx-accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+/* don't show the ring on mouse click, only keyboard */
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) { outline: none; }
+
+/* ---- Brand text selection ------------------------------------------ */
+::selection { background: var(--nx-accent); color: #0a0a0a; }
+::-moz-selection { background: var(--nx-accent); color: #0a0a0a; }
+
+/* ---- Refined scrollbar (desktop pointer devices only) -------------- */
+@media (pointer: fine) {
+  * { scrollbar-width: thin; scrollbar-color: var(--nx-accent) transparent; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb {
+    background: #c9c9c9; border-radius: 10px;
+    border: 2px solid transparent; background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover { background: var(--nx-accent); background-clip: content-box; }
+}
+
+/* ---- Comfortable tap targets for icon links on touch --------------- */
+@media (hover: none) {
+  .social-icon-wrapper { min-width: 44px; min-height: 44px;
+    display: inline-flex; align-items: center; justify-content: center; }
+}
+
+/* ---- Media: never overflow, avoid layout shift, crisp scaling ------ */
+img, video { max-width: 100%; }
+img[width][height] { height: auto; }
+
+/* ---- Honour "reduce motion": calm the heavy Webflow animations ----- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---- Print: keep it clean ------------------------------------------ */
+@media print {
+  .sticky-navigation, .waves-bar-1, .lottie-animation-7 { display: none !important; }
+}
+
+/* ---- Visual polish (on-brand, non-destructive) --------------------- */
+
+/* Anchored sections clear the sticky nav when scrolled to */
+:where(section, [id]):target { scroll-margin-top: 96px; }
+section[id], [id^="qui-"], [id^="Nos-"], #highlights, #skills { scroll-margin-top: 96px; }
+
+/* Gentle, consistent feedback on interactive elements */
+a, button, [role="button"], .w-inline-block { cursor: pointer; }
+
+/* Social icons: subtle lift on hover (pointer devices only) */
+@media (hover: hover) and (pointer: fine) {
+  .social-icon-wrapper:hover { transform: translateY(-2px); }
+}
+
+/* ---- Scroll-reveal system (additive, reduced-motion safe) ---------- */
+/* Hidden only when JS is active (html.nx-js); no-JS keeps content visible */
+.nx-js [data-nx-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .8s cubic-bezier(.2,.6,.2,1), transform .8s cubic-bezier(.2,.6,.2,1);
+  transition-delay: var(--nx-delay, 0s);
+  will-change: opacity, transform;
+}
+.nx-js [data-nx-reveal].nx-in { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .nx-js [data-nx-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}
+
+
+
+/* ---- Menu plein écran : ligne horizontale des autres pages (Contact, Blogue, Studio, Academy) ----
+   Alignée sous les grands liens. Elle apparaît en cascade à chaque ouverture du menu
+   (le menu passe de display:none à flex, ce qui relance l'animation). */
+.nx-menu-more { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 0; margin: 26px 0 0 var(--nx-menu-indent, 40px); }
+.nx-menu-more a {
+  position: relative; padding: 6px 0; color: #bdbdbd; text-decoration: none;
+  font-family: Oswald, "Plus Jakarta Sans", sans-serif; font-size: 15px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase;
+  opacity: 0; transform: translateY(14px); animation: nx-menu-in .7s cubic-bezier(.16, 1, .3, 1) forwards;
+  transition: color .3s ease;
+}
+.nx-menu-more a + a { margin-left: 30px; }
+.nx-menu-more a + a::before { content: ""; position: absolute; left: -17px; top: 50%; width: 4px; height: 4px; margin-top: -2px; border-radius: 50%; background: var(--nx-accent); }
+.nx-menu-more a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--nx-accent); transform: scaleX(0); transform-origin: right; transition: transform .45s cubic-bezier(.16, 1, .3, 1); }
+.nx-menu-more a:hover, .nx-menu-more a[aria-current="page"] { color: #fff; }
+.nx-menu-more a:hover::after, .nx-menu-more a[aria-current="page"]::after { transform: scaleX(1); transform-origin: left; }
+.nx-menu-more a:nth-child(1) { animation-delay: .45s; }
+.nx-menu-more a:nth-child(2) { animation-delay: .52s; }
+.nx-menu-more a:nth-child(3) { animation-delay: .59s; }
+.nx-menu-more a:nth-child(4) { animation-delay: .66s; }
+.nx-menu-more a:nth-child(5) { animation-delay: .73s; }
+@keyframes nx-menu-in { to { opacity: 1; transform: none; } }
+@media (max-width: 767px) {
+  .nx-menu-more { margin-left: 0; margin-top: 18px; }
+  .nx-menu-more a { font-size: 13px; letter-spacing: .12em; }
+  .nx-menu-more a + a { margin-left: 24px; }
+  .nx-menu-more a + a::before { left: -14px; }
+}
+
+/* ---- Surlignage des titres : le fond se dessine comme un coup de marqueur à l'apparition ---- */
+.nx-js [data-nx-reveal]:is(h1, h2, h3, p) .nx-accent:not(.nx-section--dark *):not(.nx-founder__photo *) {
+  background-color: transparent;
+  background-image: linear-gradient(var(--nx-mark, #ffb906), var(--nx-mark, #ffb906));
+  background-repeat: no-repeat; background-size: 0% 100%;
+  transition: background-size .9s cubic-bezier(.65, 0, .35, 1) .4s;
+}
+.nx-js .nx-about__hero .nx-accent, .nx-js .nx-section--brand .nx-accent { --nx-mark: #0a0a0a; }
+.nx-js [data-nx-reveal].nx-in:is(h1, h2, h3, p) .nx-accent:not(.nx-section--dark *):not(.nx-founder__photo *) { background-size: 100% 100%; }
+
+/* ---- Cartes et vignettes : légère élévation au survol (souris uniquement) ---- */
+@media (hover: hover) and (pointer: fine) {
+  .nx-card, .nx-service, .nx-step, .nx-blog-card { transition: transform .5s cubic-bezier(.16, 1, .3, 1), box-shadow .5s ease; }
+  .nx-card:hover, .nx-step:hover { transform: translateY(-6px); box-shadow: 0 22px 40px -24px rgba(0, 0, 0, .45); }
+  .nx-blog-card img, .nx-proj-grid img { transition: transform 1s cubic-bezier(.16, 1, .3, 1); }
+  .nx-blog-card:hover img, .nx-proj-grid a:hover img { transform: scale(1.05); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .nx-menu-more a { animation: none; opacity: 1; transform: none; }
+  .nx-js [data-nx-reveal] .nx-accent { background-size: 100% 100% !important; transition: none !important; }
+}
+
+/* ---- Listes Webflow vides : l'export statique n'a pas les données CMS, on masque « No items found. » ---- */
+.w-dyn-empty { display: none !important; }
+
+/* ---- Curseur personnalisé (js/nuxcine-cursor.js) : point jaune + traînée lumineuse ---- */
+html.nx-cursor-on, html.nx-cursor-on * { cursor: none !important; }
+html.nx-cursor-on :is(input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]):not([type="button"]), textarea, [contenteditable="true"]) { cursor: text !important; }
+.nx-cursor-trail { position: fixed; inset: 0; z-index: 2147483646; pointer-events: none; filter: blur(2px); }
+.nx-cursor-dot {
+  position: fixed; left: 0; top: 0; z-index: 2147483647; width: 8px; height: 8px; margin: -4px 0 0 -4px;
+  border-radius: 50%; background: #ffb906; pointer-events: none; opacity: 0;
+  transition: opacity .2s ease, background-color .25s ease;
+}
+.nx-cursor-dot.is-on { opacity: 1; }
+.nx-cursor-dot.is-dark { background: #0a0a0a; }
+.nx-cursor-dot.is-text { opacity: 0; }
+@media (hover: none), (prefers-reduced-motion: reduce) { .nx-cursor-dot, .nx-cursor-trail { display: none; } }
+/* Le curseur vit dans la couche du dessus (popover, pour rester visible au-dessus des fenêtres) : on neutralise
+   les styles par défaut du navigateur. */
+.nx-cursor-dot, .nx-cursor-trail { border: 0; padding: 0; overflow: visible; color: inherit; }
+.nx-cursor-trail { margin: 0; width: 100vw; height: 100vh; background: transparent; }
+
+/* ---- Grands titres : montée mot par mot derrière un masque (js : splitHeadings) ---- */
+.nx-js .nx-split[data-nx-reveal] { opacity: 1; transform: none; }
+/* Marge haute large : les accents des capitales Anton (Ê, À, É) dépassent la ligne et ne doivent pas être coupés. */
+.nx-split .nx-w { display: inline-block; overflow: hidden; vertical-align: top; padding: .6em .05em .1em; margin: -.6em -.05em -.1em; }
+.nx-js .nx-split .nx-wi { display: inline-block; transform: translate3d(0, 115%, 0) rotate(5deg); transform-origin: 0 100%;
+  transition: transform 1s cubic-bezier(.16, 1, .3, 1); transition-delay: calc(var(--nx-delay, 0s) + var(--i, 0) * 70ms); }
+.nx-js .nx-split.nx-in .nx-wi { transform: none; }
+/* La boîte du mot surligné se dessine une fois les mots arrivés. */
+.nx-js .nx-split .nx-accent { transition-delay: calc(var(--nx-delay, 0s) + var(--nx-words, 4) * 70ms + .35s) !important; }
+
+/* ---- Menu plein écran : liens plus petits (plus d'air autour des accents À, É) ---- */
+/* Chaque lien existe en deux exemplaires empilés (effet au survol) : une hauteur de ligne généreuse garde
+   les accents de chaque exemplaire dans sa propre case, sans déborder sur l'autre. */
+.menu .navigation-item-text, .menu .navigation-item-text-2 { font-size: clamp(36px, 4.3vw, 62px) !important; line-height: 100px !important; }
+.menu .navigation-text-wrapper, .menu .navigation-link { height: 100px !important; }
+.menu .navigation-items { grid-row-gap: 0 !important; }
+@media (max-width: 767px) {
+  .menu .navigation-item-text, .menu .navigation-item-text-2 { font-size: 34px !important; line-height: 60px !important; letter-spacing: 3px !important; }
+  .menu .navigation-text-wrapper, .menu .navigation-link { height: 60px !important; }
+}
+
+/* ---- Menu plein écran : réseaux sociaux en bas à droite, en blanc ---- */
+.nx-menu-social { position: fixed; right: clamp(24px, 4vw, 64px); bottom: clamp(24px, 5vh, 56px); z-index: 100; display: flex; flex-direction: column; align-items: flex-end; gap: 14px; }
+.nx-menu-social span { font-family: Oswald, "Plus Jakarta Sans", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: #8f8f8f; opacity: 0; animation: nx-menu-in .7s cubic-bezier(.16, 1, .3, 1) .55s forwards; }
+.nx-menu-social div { display: flex; gap: 12px; }
+.nx-menu-social a { display: grid; place-items: center; width: 46px; height: 46px; border: 1px solid #ffffff33; border-radius: 50%; color: #fff; text-decoration: none;
+  opacity: 0; transform: translateY(14px); animation: nx-menu-in .7s cubic-bezier(.16, 1, .3, 1) forwards;
+  transition: background-color .3s ease, border-color .3s ease, color .3s ease; }
+.nx-menu-social a:nth-child(1) { animation-delay: .6s; } .nx-menu-social a:nth-child(2) { animation-delay: .66s; }
+.nx-menu-social a:nth-child(3) { animation-delay: .72s; } .nx-menu-social a:nth-child(4) { animation-delay: .78s; }
+.nx-menu-social a:hover { background: var(--nx-accent); border-color: var(--nx-accent); color: #0a0a0a; }
+.nx-menu-social svg { width: 19px; height: 19px; fill: currentColor; }
+/* Menu ouvert : les icônes noires du haut (invisibles sur fond noir) disparaissent. */
+.sticky-navigation:has(.menu[style*="flex"]) .navbar .social-content { opacity: 0; pointer-events: none; }
+@media (max-width: 767px) { .nx-menu-social { right: 50%; transform: translateX(50%); align-items: center; } }
+@media (prefers-reduced-motion: reduce) { .nx-menu-social span, .nx-menu-social a { animation: none; opacity: 1; transform: none; } }
+
+/* ---------- Sélecteur de langue FR / EN (en haut à droite, à la place des réseaux sociaux) ---------- */
+.nx-lang { display: inline-flex; align-items: center; justify-self: end; gap: 2px; padding: 3px; border: 1.5px solid #0a0a0a; border-radius: 999px; background: rgba(255, 255, 255, .18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-family: "Plus Jakarta Sans", sans-serif; transition: opacity .3s ease; }
+.nx-lang a { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; height: 32px; padding: 0 12px; border-radius: 999px; color: #0a0a0a; font-size: 13px; font-weight: 800; letter-spacing: .12em; line-height: 1; text-decoration: none; transition: background-color .3s ease, color .3s ease; }
+.nx-lang a:hover { background: rgba(10, 10, 10, .1); }
+.nx-lang a[aria-current="true"] { background: #0a0a0a; color: #ffb906; pointer-events: none; }
+.nx-lang a:focus-visible { outline: 2px solid #0a0a0a; outline-offset: 2px; }
+/* Menu plein écran ouvert : le sélecteur s'efface, comme les réseaux sociaux avant lui. */
+.sticky-navigation:has(.menu[style*="flex"]) .navbar .nx-lang { opacity: 0; pointer-events: none; }
+/* Studio : dans la barre, avant le bouton « Réserver ». */
+.nav-button-wrapper .nx-lang { margin-right: 12px; }
+/* Pages sans la barre principale (Communauté, Academy, 404) : pastille flottante en bas à gauche. */
+.nx-lang--float { position: fixed; left: 18px; bottom: calc(18px + env(safe-area-inset-bottom)); z-index: 999; background: rgba(255, 255, 255, .78); box-shadow: 0 10px 26px -14px rgba(0, 0, 0, .55); }
+/* Téléphone : la barre n'a que deux colonnes ; le sélecteur se place entre le logo et le menu. */
+@media screen and (max-width: 479px) {
+  .navbar { grid-template-columns: 1fr auto auto; }
+  .navbar > .nx-lang { order: 1; margin-right: 14px; }
+  .navbar > .hamburger { order: 2; }
+  .nx-lang a { min-width: 34px; height: 28px; padding: 0 9px; font-size: 12px; }
+}
+
+/* ---------- Bandeau de recrutement : « île » noire suspendue en haut de l'écran (façon Dynamic Island) ----------
+   Centrée, arrondie en bas, avec deux arrondis inversés qui la raccordent au bord supérieur ; elle s'ouvre en
+   s'étirant au chargement et respire au survol. Le « Postuler » et la croix restent à l'intérieur. */
+.waves-bar-1 {
+  width: fit-content; max-width: calc(100% - 120px); height: auto; margin: 0 auto; padding: 9px 50px 11px 22px;
+  border-radius: 0 0 24px 24px; background-color: #0a0a0a; transform-origin: 50% 0;
+  box-shadow: 0 14px 30px -18px rgba(0, 0, 0, .55);
+  animation: nx-island-in 1s cubic-bezier(.34, 1.45, .64, 1) .25s both;
+  transition: transform .5s cubic-bezier(.34, 1.45, .64, 1);
+}
+.waves-bar-1:hover { transform: scale(1.025); }
+.waves-bar-1::before, .waves-bar-1::after { content: ""; position: absolute; top: 0; width: 24px; height: 24px; pointer-events: none; }
+.waves-bar-1::before { right: calc(100% - 1px); background: radial-gradient(circle at 0 100%, transparent 23.5px, #0a0a0a 24px); }
+.waves-bar-1::after { left: calc(100% - 1px); background: radial-gradient(circle at 100% 100%, transparent 23.5px, #0a0a0a 24px); }
+.waves-bar-1 .waves-content-bar-1 { grid-column-gap: 10px; animation: nx-island-content .6s ease .75s both; }
+.waves-bar-1 .waves-content-bar-1::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: #ffb906; box-shadow: 0 0 0 0 rgba(255, 185, 6, .7); animation: nx-island-dot 1.8s ease-out infinite; }
+.waves-bar-1 .waves---paragraph-regular { font-size: 15px; }
+.waves-bar-1 .waves-tag-bar-1 { margin-left: 14px; }
+.waves-bar-1 .waves-dismmiss-bar-1 { inset: 0 16px 0 auto; width: 18px; height: 18px; opacity: .8; }
+@keyframes nx-island-in {
+  0% { transform: scale(.32, .55); opacity: 0; }
+  35% { opacity: 1; }
+  70% { transform: scale(1.03, 1.04); }
+  100% { transform: none; }
+}
+@keyframes nx-island-content { from { opacity: 0; filter: blur(4px); } }
+@keyframes nx-island-dot { 0% { box-shadow: 0 0 0 0 rgba(255, 185, 6, .7); } 75%, 100% { box-shadow: 0 0 0 8px rgba(255, 185, 6, 0); } }
+@media screen and (max-width: 767px) {
+  .waves-bar-1 { max-width: calc(100% - 60px); padding: 10px 40px 12px 18px; text-align: left; }
+  .waves-bar-1 .waves-content-bar-1 { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 8px 10px; width: auto; }
+  .waves-bar-1 .waves-tag-bar-1 { grid-column: 2; justify-self: start; }
+  .waves-bar-1 .waves---paragraph-regular { font-size: 13px; }
+  .waves-bar-1 .waves-tag-bar-1 { margin-left: 0; }
+  .waves-bar-1 .waves-dismmiss-bar-1 { inset: 0 12px 0 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .waves-bar-1, .waves-bar-1 .waves-content-bar-1, .waves-bar-1 .waves-content-bar-1::before { animation: none; }
+}
+
+/* ---------- Reflet jaune sur les blocs au survol (js/nuxcine-glow.js), comme le verre de Yoca média ----------
+   Le calque .nx-glow porte deux couches : ::before = lumière douce qui suit la souris, ::after = anneau de 1,5 px
+   (masque) allumé seulement du côté du curseur. Position et taille viennent de --gx / --gy / --gw / --gh. */
+:where(.cf-growth-wrapper, .nx-card, .nxj-job > summary, .nx-blog-card, .nxs__card, .event-card, .service-card, .nx-callout, .nxw__row) { position: relative; }
+.nx-glow { position: absolute; inset: 0; z-index: 3; border-radius: inherit; pointer-events: none; }
+.nx-glow::before, .nx-glow::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .5s ease; }
+.nx-glow::before {
+  background: radial-gradient(var(--gw, 260px) var(--gh, 260px) at var(--gx, 50%) var(--gy, 50%), rgba(255, 185, 6, .16) 0%, rgba(255, 185, 6, .05) 40%, transparent 70%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);
+}
+.nx-glow::after {
+  padding: 1.5px;
+  background: radial-gradient(calc(var(--gw, 260px) * .9) calc(var(--gh, 260px) * .9) at var(--gx, 50%) var(--gy, 50%), rgba(255, 185, 6, .9), transparent 68%);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+}
+.nx-glow-on > .nx-glow::before, .nx-glow-on > .nx-glow::after { opacity: 1; transition-duration: .25s; }
+/* Blocs clairs : lumière un peu plus marquée pour rester visible sur le blanc. */
+.nx-card:not(.nx-section--dark *) > .nx-glow::before, .nxj-job > summary > .nx-glow::before { background: radial-gradient(var(--gw, 260px) var(--gh, 260px) at var(--gx, 50%) var(--gy, 50%), rgba(255, 185, 6, .22) 0%, rgba(255, 185, 6, .07) 42%, transparent 70%); }
+@media (hover: none), (prefers-reduced-motion: reduce) { .nx-glow { display: none; } }
+
+/* ---------- Bouton du menu et logo : couleur selon le fond (js/nuxcine-navtone.js) ---------- */
+/* Fond sombre ou photo : bouton jaune, logo blanc. Fond jaune ou clair : bouton noir, logo noir. */
+.sticky-navigation .hamburger .vertical-line-1, .sticky-navigation .hamburger .verical-line-2 { transition: background-color .3s ease; }
+.sticky-navigation[data-nx-burger="dark"] .hamburger .vertical-line-1,
+.sticky-navigation[data-nx-burger="dark"] .hamburger .verical-line-2 { background-color: #ffb906 !important; }
+.sticky-navigation[data-nx-burger="yellow"] .hamburger .vertical-line-1,
+.sticky-navigation[data-nx-burger="yellow"] .hamburger .verical-line-2,
+.sticky-navigation[data-nx-burger="light"] .hamburger .vertical-line-1,
+.sticky-navigation[data-nx-burger="light"] .hamburger .verical-line-2 { background-color: #0a0a0a !important; }
+.sticky-navigation .navbar > a img { transition: filter .3s ease; }
+.sticky-navigation[data-nx-logo="dark"] .navbar > a img[src*="ICON_BLACK"],
+.sticky-navigation[data-nx-logo="yellow"] .navbar > a img[src*="ICON_WHITE"],
+.sticky-navigation[data-nx-logo="light"] .navbar > a img[src*="ICON_WHITE"] { filter: invert(1); }
