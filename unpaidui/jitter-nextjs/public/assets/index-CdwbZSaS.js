@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="810014ab-0fc7-5ebb-bd18-673ce7310bd5")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{t as e}from"./jsx-runtime-DbB-30It.js";import{o as t}from"./components-BOV2s67Q.js";import{n}from"./pageMeta-DTVZvEVk.js";import{t as r}from"./redirect-CXwQpzox.js";var i=e(),a=()=>(0,i.jsx)(r,{replace:!0,to:`/admin/backoffice/users`,"data-sentry-element":`Redirect`,"data-sentry-component":`BackofficePage`,"data-sentry-source-file":`index.tsx`}),o=n({robotsNoIndex:!0,title:`Backoffice`}),s=t(a);export{s as default,o as meta};
+//# debugId=810014ab-0fc7-5ebb-bd18-673ce7310bd5

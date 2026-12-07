@@ -1,0 +1,5 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="c4dc0e8d-7ad4-55e1-8061-9dc9ab0722ba")}catch(e){}}();
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/index.umd-C6aBi4wE.js","assets/rolldown-runtime-fEC6zUEA.js"])))=>i.map(i=>d[i]);
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{o as e}from"./rolldown-runtime-fEC6zUEA.js";import{t}from"./preload-helper-D1AebWhl.js";import{i as n,n as r}from"./tslib.es6-B6UoaiWd.js";function i(i){return r(this,void 0,void 0,function(){var r;return n(this,function(n){switch(n.label){case 0:return[4,t(()=>import(`./index.umd-C6aBi4wE.js`).then(t=>e(t.default)),__vite__mapDeps([0,1]))];case 1:return r=n.sent(),i._plugins=r,[2]}})})}export{i as loadLegacyVideoPlugins};
+//# debugId=c4dc0e8d-7ad4-55e1-8061-9dc9ab0722ba

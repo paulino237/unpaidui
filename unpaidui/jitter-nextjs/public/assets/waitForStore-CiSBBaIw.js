@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="0847d75c-a916-5343-9e5b-aef4cf43c8e7")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();async function e(e,t,n){if(n.aborted)throw n.reason;t(e.getState())||await new Promise((r,i)=>{let a=()=>{s(),n.removeEventListener(`abort`,o)},o=()=>{a(),i(n.reason)},s=e.subscribe(()=>{t(e.getState())&&(a(),r())});n.addEventListener(`abort`,o,{once:!0}),n.aborted&&o()})}export{e as t};
+//# debugId=0847d75c-a916-5343-9e5b-aef4cf43c8e7

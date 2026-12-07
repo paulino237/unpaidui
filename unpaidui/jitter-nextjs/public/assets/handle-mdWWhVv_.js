@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="1fe9c74b-f102-5f3c-815d-b3f88d18f79d")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{ra as e}from"./errorTracking-8se4-Yd2.js";function t(t){if(e(t)&&`bodyClassname`in t&&typeof t.bodyClassname==`string`)return t.bodyClassname}function n(t){return e(t)&&`appPage`in t&&t.appPage===!0}function r(t){return e(t)&&`aiChat`in t&&t.aiChat===!0}export{r as n,n as r,t};
+//# debugId=1fe9c74b-f102-5f3c-815d-b3f88d18f79d

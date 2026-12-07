@@ -1,0 +1,16 @@
+@keyframes pretymeloPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+
+.chakra-accordion__itemContent {
+  transition: grid-template-rows 0.3s ease, opacity 0.3s ease;
+}
+
+/* Override SSR Emotion opacity:0 reveal classes so no section remains hidden */
+body main section,
+body main section *:not([hidden]),
+body footer,
+body footer * {
+  opacity: 1 !important;
+}

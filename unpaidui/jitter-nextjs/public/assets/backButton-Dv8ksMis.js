@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="4cd304a7-be52-59b9-be9f-e3f441794098")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{t as e}from"./jsx-runtime-DbB-30It.js";import{t}from"./link-DyxnBH14.js";var n=`_backButton_1w868_65`,r=e(),i=()=>(0,r.jsx)(t,{url:`/account/`,variant:`link1`,className:n,flex:!1,"data-sentry-element":`Link`,"data-sentry-component":`BackButton`,"data-sentry-source-file":`backButton.tsx`,children:`<- Back`});export{i as t};
+//# debugId=4cd304a7-be52-59b9-be9f-e3f441794098

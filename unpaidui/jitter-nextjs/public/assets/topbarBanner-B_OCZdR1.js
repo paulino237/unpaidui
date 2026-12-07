@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="9e5ccd80-ee48-5091-aadd-01d7b53fafa9")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{t as e}from"./jsx-runtime-DbB-30It.js";import"./link-DyxnBH14.js";import{h as t}from"./src-Ck2AlMnF.js";import"./src-BrwXi-yO.js";import"./setBodyClassName-BRxzKeVI.js";e();var n=`hasSeenMobbinAwardsBanner`;function r(){let[e,r]=t(n,!1);return null}export{r as t};
+//# debugId=9e5ccd80-ee48-5091-aadd-01d7b53fafa9

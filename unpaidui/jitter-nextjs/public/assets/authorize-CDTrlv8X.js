@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="4a802f6c-c2ee-5424-b94d-1eb24baaf9db")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{n as e,t}from"./oauth-D6LJTxta.js";async function n({request:n}){let r=new URL(n.url).searchParams;try{return await t(`continue`,r.toString(),{postLogin:!0}),{failed:!1,metadata:{name:void 0,logoUrl:void 0}}}catch{return{failed:!0,metadata:await e(r.get(`client_id`)).catch(()=>({name:void 0,logoUrl:void 0}))}}}export{n as t};
+//# debugId=4a802f6c-c2ee-5424-b94d-1eb24baaf9db

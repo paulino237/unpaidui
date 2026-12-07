@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="f5ff2343-cbfc-5496-986e-fc79f901bbb6")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{n as e,t}from"./match-sorter.esm-aDqNFlmD.js";var n=new Intl.Segmenter(`en`,{granularity:`word`});function r(e){return Array.from(n.segment(e)).filter(({isWordLike:e})=>e).map(({segment:e})=>e)}function i(n,i,a,{sorter:o}={}){let s=r(i);return s.length===0?[]:s.reduceRight((n,r)=>t(n,r,{keys:a,threshold:e.CONTAINS,sorter:o}),n)}export{i as n,r as t};
+//# debugId=f5ff2343-cbfc-5496-986e-fc79f901bbb6

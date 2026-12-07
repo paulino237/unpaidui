@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="0a5acf0f-f99c-54ca-b82e-d5ccf3eda7c0")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{t as e}from"./jsx-runtime-DbB-30It.js";import{n as t,o as n}from"./components-BOV2s67Q.js";import"./route-admin-DiS8izpW.js";import"./route-admin-DHsAEJRD.js";var r=e();function i(){return!0}var a=n(function(){return(0,r.jsx)(t,{"data-sentry-element":`Outlet`,"data-sentry-component":`AdminRoute`,"data-sentry-source-file":`route-admin.tsx?route-chunk=main`})});export{a as default,i as shouldRevalidate};
+//# debugId=0a5acf0f-f99c-54ca-b82e-d5ccf3eda7c0

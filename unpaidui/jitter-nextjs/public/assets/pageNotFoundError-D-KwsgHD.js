@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="52c67da2-20f7-5682-bceb-2ade56a1ed92")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{t as e}from"./jsx-runtime-DbB-30It.js";import{t}from"./fullPageError-Cflg_F13.js";var n=e();function r(){return(0,n.jsx)(t,{variant:`white`,title:`Page not found.`,description:`The page you are trying to access does not exist.`,emoji:`🧐`,"data-sentry-element":`FullPageError`,"data-sentry-component":`PageNotFoundError`,"data-sentry-source-file":`pageNotFoundError.tsx`})}export{r as t};
+//# debugId=52c67da2-20f7-5682-bceb-2ade56a1ed92

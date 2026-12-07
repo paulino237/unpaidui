@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="12e899bb-1bc0-5b95-923f-1e31b64abaa5")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{I as e,t}from"./src-Ck2AlMnF.js";import{S as n}from"./hooks-DngIytaZ.js";import{r,t as i}from"./filesPage.module-yoDqTXNj.js";function a(){return e(`(max-width: ${n.md-1}px) and (hover: none)`)}var o=t(`div`,r),s=i;function c(e,t){let n=e.findIndex(e=>t===`#${e}`);return n===-1?void 0:{index:n,align:`center`}}export{a as i,s as n,c as r,o as t};
+//# debugId=12e899bb-1bc0-5b95-923f-1e31b64abaa5

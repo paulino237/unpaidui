@@ -1,0 +1,24 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+._clientsOuter_qcur3_67._marquee_qcur3_93 {
+  justify-content: center !important;
+  overflow: hidden !important;
+}
+
+._clientsOuter_qcur3_67 ._clientsInner_qcur3_89:not(:first-child),
+._clientsOuter_qcur3_67 ._clientsItems_qcur3_103:not(:first-child) {
+  display: none !important;
+}
+
+header._header_1ctqk_2._showBackground_1ctqk_96 ._mainNavBg_1ctqk_38 {
+  opacity: 1 !important;
+  background-color: #ffffff !important;
+  border-radius: 20px !important;
+  border: 1px solid rgba(25, 23, 28, 0.07) !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.08) !important;
+  transform: translate(-50%) !important;
+}

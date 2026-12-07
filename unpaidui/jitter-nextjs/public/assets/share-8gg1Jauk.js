@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="063c34b6-0075-52fd-87e3-41f7af93e557")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{Sf as e}from"./stores-DRHWZX7c.js";import{a as t,i as n}from"./aws-BNCPIKmI.js";import{s as r,v as i}from"./project-BER2oLCd.js";import{t as a}from"./queryString-B9_zRfDB.js";var o=async({request:o})=>{let s=a(new URL(o.url).search),c=s.id,l=s.bucket?t(s.bucket):n();if(!c)return;let u=await r(c,l);if(u)return{immutableConf:e((await i(u)).tree),fileId:c,bucket:l}};export{o as t};
+//# debugId=063c34b6-0075-52fd-87e3-41f7af93e557

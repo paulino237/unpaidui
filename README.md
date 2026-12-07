@@ -30,6 +30,8 @@
 | <a href="unpaidui/laboiteaslides"><img src="showcase/laboiteaslides.jpg" width="320" alt="La Boite a Slides" /></a> | **[La Boîte à Slides](unpaidui/laboiteaslides)** | Premium presentation agency — 3D crystal prism hero, editorial typography & ISO 9001 showcase | `Next.js` `Tailwind` `Three.js` |
 | <a href="unpaidui/rainboow"><img src="showcase/rainboow.jpg" width="320" alt="Rainboow" /></a> | **[Rainboow](unpaidui/rainboow)** | French design & Webflow/Astro growth agency — interactive 3D gradient tube ribbon hero & case studies | `Next.js` `Tailwind` `Three.js` |
 | <a href="unpaidui/premotio"><img src="showcase/premotio.jpg" width="320" alt="Premotio" /></a> | **[Premotio](unpaidui/premotio)** | Design into polished motion — interactive 3D WebGL rotating card cylinder & motion library | `Nuxt.js` `WebGL` `Three.js` |
+| <a href="unpaidui/jitter-nextjs"><img src="showcase/jitter.jpg" width="320" alt="Jitter" /></a> | **[Jitter](unpaidui/jitter-nextjs)** | Collaborative motion design tool with AI — animated typography, template marquee & GSAP interactions | `Next.js` `GSAP` |
+| <a href="unpaidui/pretymelo-nextjs"><img src="showcase/pretymelo.jpg" width="320" alt="Pretymelo" /></a> | **[Pretymelo](unpaidui/pretymelo-nextjs)** | Custom AI song creation platform — French wedding & celebration landing page with mobile preview | `Next.js` `GSAP` |
 
 ## Run locally
 

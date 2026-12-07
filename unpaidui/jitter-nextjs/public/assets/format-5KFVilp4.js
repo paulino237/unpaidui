@@ -1,0 +1,4 @@
+
+!function(){try{var e="undefined"!=typeof window?window:"undefined"!=typeof global?global:"undefined"!=typeof globalThis?globalThis:"undefined"!=typeof self?self:{},n=(new e.Error).stack;n&&(e._sentryDebugIds=e._sentryDebugIds||{},e._sentryDebugIds[n]="cc6263ac-2b8d-55de-89e6-0a38586b0613")}catch(e){}}();
+(function(){try{var e=typeof window<`u`?window:typeof global<`u`?global:typeof globalThis<`u`?globalThis:typeof self<`u`?self:{};e.SENTRY_RELEASE={id:`v2026-12-04-c98955d`}}catch{}})();import{Ct as e}from"./src-Ck2AlMnF.js";import{C as t}from"./utils-Uv3mfONp.js";var n=new Map,r=e=>{if(typeof Intl>`u`)return;let r=e.toUpperCase(),i=n.get(r);return i===void 0&&(i=new Intl.NumberFormat(t(),{style:`currency`,currency:r,minimumFractionDigits:0,compactDisplay:`short`,currencyDisplay:`narrowSymbol`}),n.set(r,i)),i},i={format:t=>`$${e(t,2)}`},a=(e,t)=>(r(t)??i).format(e);export{a as t};
+//# debugId=cc6263ac-2b8d-55de-89e6-0a38586b0613
